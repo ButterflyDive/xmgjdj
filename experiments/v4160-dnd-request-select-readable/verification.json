@@ -1,0 +1,7 @@
+{
+ "cases": 40000,
+ "scope": "complete DND pending-request selector 0xA26E..0xA2E2 (inside 0xA204 handler)",
+ "fields": "branch=[gp+180], blocked=[gp+174], value=[gp+178]",
+ "mapping": "branch==0: blocked->no request; else value?3:1 . branch==3: value?10:12 . else: value?11:9 . request tail-> latch 0xB6EA",
+ "note": "TSL9-internal DND codes; NOT a decoded Tesla CAN signal (no TSL9 CAN spec; opendbc/flipper-tesla-fsd is a different device)"
+}

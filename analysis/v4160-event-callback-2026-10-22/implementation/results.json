@@ -1,0 +1,38 @@
+{
+  "schema": "TSL9-callback-selected-formal-v1",
+  "results": [
+    {
+      "kind": "host",
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-event-callback\\build\\formal-host-final\\c\\verification.json",
+      "sha256": "f9a7e364c01abf1f6622083cdcd595837ba6900889c3a960e37626840bb1a813",
+      "metadata": "receipts/host-c.json"
+    },
+    {
+      "kind": "host",
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-event-callback\\build\\formal-host-final\\cpp\\verification.json",
+      "sha256": "4962969aeb362d02177a4940b4e489dbb4e949c63e012f4e6e76831308e9ae62",
+      "metadata": "receipts/host-cpp.json"
+    },
+    {
+      "kind": "native",
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-event-callback\\build\\formal-native\\c\\verification.json",
+      "sha256": "6f12eb06c6e52ceb885a59d2c07bb6a8ebf91c0fc43b7b6e4e798710e72c1bf5",
+      "metadata": "receipts/native-c.json"
+    },
+    {
+      "kind": "native",
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-event-callback\\build\\formal-native\\cpp\\verification.json",
+      "sha256": "ffb0c07547f0bc396b683e986aff8b4a573fb5ab948372351186009e1fc9a385",
+      "metadata": "receipts/native-cpp.json"
+    }
+  ],
+  "native_bytes": 658,
+  "original_bytes": 632,
+  "native_fit": false,
+  "original_ABI_admitted": false,
+  "BIN_exported": false
+}

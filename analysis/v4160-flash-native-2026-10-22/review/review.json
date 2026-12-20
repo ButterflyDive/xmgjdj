@@ -1,0 +1,52 @@
+{
+  "schema":"ID2966-independent-flash-native-review-v1",
+  "passed":true,
+  "source_seal_sha256":"67f43fd3bf0f8e94d316952ab931109e5069f06c6078152bf3c6995dad9b423d",
+  "original_firmware_sha256":"0ee64183daaa140acac7dbb6c0f7c26d1fe625344ed158151731a9b2632fb667",
+  "model_inputs":[
+    {"path":"experiments/tsl9-v4160-flash-native/src/flash_native.c","sha256":"a937b855436127a16300ea62ee5a0b44fe09ab0c0e19a0395ee15bcc34025494"},
+    {"path":"experiments/tsl9-v4160-flash-native/src/flash_native.h","sha256":"b26fe2050e88708e7d18257841f5682ac49fcd4b402aac42ffc5aaae649dd7bd"},
+    {"path":"experiments/tsl9-v4160-flash-native/src/native_io.h","sha256":"77a46db44e17958027dd01caa6c730fcd4172bce14d56d774876e909b56d3503"},
+    {"path":"experiments/tsl9-v4160-flash-native/src/host_io.c","sha256":"01bb5096a99afdc6e774733121417994a250f40c3f0a6924ddd5b5db57861857"},
+    {"path":"experiments/tsl9-v4160-flash-native/src/host_io.h","sha256":"41e0e2509a3e49a5f99fee0e703df44180f8a344a3c28bb782459f66dd27292a"},
+    {"path":"experiments/tsl9-v4160-flash-native/tests/test_flash.c","sha256":"574145330cab322daa09331e55d68fe8d5740950e207f7179a4d71c8da8b5718"},
+    {"path":"experiments/tsl9-v4160-flash-native/verify.py","sha256":"9ef74cf130304001785eadee7dbe462df87c1a5afa0ac116d081eeaecfd93731"},
+    {"path":"experiments/tsl9-v4160-flash-native/verify_host.py","sha256":"d1f470a8539eb9815eaa65230a6da974f7dd21b2c009950516e0e3d250cc377e"},
+    {"path":"scripts/portable_verify.py","sha256":"93933fcb13a0fc45c9c5c82ebb1584a94298e28888d4f7f6a359237c7d3f8754"}
+  ],
+  "case_inputs":[
+    {"path":"implementation/verify_native.py","sha256":"1c0878d97e75bf7609e5fe9a458a57cf8fba134cd4ce4ed29af4e144f23d50d6"},
+    {"path":"implementation/probe_native.py","sha256":"68c779c7b5189780703c4b5f63116fb40846fecc7b67329c5c5967a304f5ad2f"},
+    {"path":"compiler-review/review.py","sha256":"8b04718cadb328b6a84b5f0791df666f968340db75134807e9f299b6f43b1448"}
+  ],
+  "receipts":[
+    {"kind":"effects","path":"receipts/effects-effects-283f86fd83a64f33a4b3435f94623d3f-c.json","sha256":"97cf966968ca655029beb69d395e09208aa3ba960e17c5e7986f1265c86390bb"},
+    {"kind":"effects","path":"receipts/effects-effects-214fda21f4e841e889570ff4bd86a5b6-cpp.json","sha256":"ae873ed105d584e4978be46aad50f1c2200c28d5233fe7b2e0f5567d40807659"},
+    {"kind":"host","path":"receipts/host-c.json","sha256":"ff9f685d925a0832a277d43585b13bbc8dac02f770a1099b24173853f1c553d4","artifact_path":"formal-host-372b9ca9d239413da35d9838d02e5558/c/verification.json"},
+    {"kind":"host","path":"receipts/host-cpp.json","sha256":"acc7e9cb56a0a103e9497cf373d8bba6a2c0ea5d13e6cbfb3ef148525d3d5014","artifact_path":"formal-host-372b9ca9d239413da35d9838d02e5558/cpp/verification.json"},
+    {"kind":"native","path":"receipts/native-c.json","sha256":"c58fb50e496b21cb3653f8e42ac13ec46b42a9fcbad03c3977dc4048da7a1c7a","artifact_path":"formal-native-e7e00f684d324cd0bd0f05e5a1671b34/c/verification.json"},
+    {"kind":"native","path":"receipts/native-cpp.json","sha256":"7813f6c5d78ef360eb201e125ed5d5d102c807b44fec813a7790573f8d189ed6","artifact_path":"formal-native-e7e00f684d324cd0bd0f05e5a1671b34/cpp/verification.json"}
+  ],
+  "native_component_ELF_sha256":"1097156d90ee982a6c03c903785b563acae0357d1bbc7b7c2e29315adbf5d613",
+  "original_bytes":262,"original_instructions":99,
+  "native_bytes":256,"native_instructions":98,
+  "native_function_bytes":{"quarter":64,"status":8,"unlock":30,"lock":14,"erase":46,"program":94},
+  "host_per_language":{"groups":5,"cases":481,"checks":247191,"compiled_controls":6},
+  "independent_expected_effects_per_language":{"groups":1,"cases":12,"checks":8964,"compiled_controls":12},
+  "raw_native_controls_per_language":15,
+  "IR_transcript_controls_per_language":3,
+  "blocking_findings_after_final_verification":[],
+  "closed_review_findings":["Normal effects have an independent expected-order/value/known-mask oracle before prefix comparison","Final host CLI requires exact frozen coverage and before/after runner/helper pins","Native review receives the actual model source directory rather than the source-proof directory"],
+  "unresolved_gaps":["Program aligns A0 after its initial polls, unlike original18EFA; nonreturn/fault/asynchronous GPR prefixes are not equivalent","Quarter keeps the32B frame and SP+12 reload but changes prologue save order","The6B original program tail is not established free or integrated","No whole-image symbol/reference/interior-entry ownership integration is performed","Host normal output slots are semantic observations, not hardware register captures","Actual Flash persistence, faults, controller timing, resident contracts and hardware compatibility remain unproved"],
+  "new_product_features_implemented":false,
+  "new_firmware_BIN":false,
+  "full_image_integration":false,
+  "pointwise_async_equivalence":false,
+  "nonreturn_physical_GPR_prefix_equivalence":false,
+  "target_execution":false,
+  "ISA_emulation":false,
+  "network":false,
+  "device_io":false,
+  "hardware":false,
+  "OTA_ready":false
+}

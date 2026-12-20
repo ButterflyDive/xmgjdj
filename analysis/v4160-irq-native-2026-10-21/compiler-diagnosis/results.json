@@ -1,0 +1,22 @@
+{
+  "schema": "TSL9-IRQ-SP-only-compiler-diagnosis-index-v1",
+  "results": [
+    {
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-irq-native-2026-10-21\\compiler-diagnosis\\build\\allow-sp-75a0d59f6f5b484fbe84df8bee83ef5c-c\\verification.json",
+      "metadata": "receipts/c.json",
+      "artifact_dir": "build/allow-sp-75a0d59f6f5b484fbe84df8bee83ef5c-c",
+      "sha256": "cc1b42525cf1d6af7ec6051663d606844563e3a12279960631bc4f97c7b51dc5",
+      "accepted_native_candidate": false
+    },
+    {
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-irq-native-2026-10-21\\compiler-diagnosis\\build\\allow-sp-6b24db9d770148788ce5e8aafdcefb5f-cpp\\verification.json",
+      "metadata": "receipts/cpp.json",
+      "artifact_dir": "build/allow-sp-6b24db9d770148788ce5e8aafdcefb5f-cpp",
+      "sha256": "fa2b6941ed8ad194fb4ac83e50954332aa852fb09fc07333e6080d0776f72598",
+      "accepted_native_candidate": false
+    }
+  ],
+  "accepted_native_candidate": false
+}

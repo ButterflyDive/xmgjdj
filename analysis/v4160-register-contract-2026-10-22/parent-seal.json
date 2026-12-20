@@ -1,0 +1,28 @@
+{
+  "schema": "TSL9-register-contract-parent-seal-v1",
+  "members": {
+    "README.md": "80bfccce76f51bf0b1855ac15791caea6e574e92951f97925eb5ad792c1a0e38",
+    "readme.zh-TW.md": "80bfccce76f51bf0b1855ac15791caea6e574e92951f97925eb5ad792c1a0e38",
+    "readme.en.md": "65a6719874de2b6be63dc9cdd0961e442554a5333530792968250432b0390b41",
+    "check-parents.py": "b328c1b48957ed0a06c0ce26d973c14619345f36717b621cc46ed7829d2b0fee",
+    "implementation/seal.json": "123ab0cab2022ae696734b3e0cc61a3e4aa4420dd042e32676794f12986aa8aa",
+    "abi-review/seal.json": "c234e40107ae5358b0ce4bb7d85f5b486b3efda5480b8e57718d75f768db9ec4",
+    "adc-review/seal.json": "e00c429d0db7e336243cfeeef830b1d91d559cf325cc433efa886dab737cadb9",
+    "formatting-history.json": "a9e79c80a60585d07e764c7567ffaa69ddadc50976b563342344692d85ab7460"
+  },
+  "external_inputs": {
+    "analysis/v4160-resident-native-2026-10-22/parent-seal.json": "3f10f69ee404ecbc9fb5efa0f23de86e33b169cf7c922a01edc3d5a7e2728936",
+    "analysis/v4160-resident-native-2026-10-22/implementation/seal.json": "ee796f84e71402ea3a4fa1d76eaaa1ce6463ded4ce0ecff57672617cf6627082",
+    "analysis/v4160-resident-memory-2026-10-22/implementation/seal.json": "73633f762a07d435e0c72cb176485bd68300ced2bd6bd28ca02f5ed06e228d5e",
+    "analysis/v4160-config-lifetime-2026-10-22/implementation/seal.json": "9500911ca141554964490694cead0c4511998a6a75ad9181665696b89d6a8220",
+    "analysis/v4160-ota-source-wiring-2026-10-22/parent-seal.json": "97e8bef8c2ba3d64d6eda2520f8ae9f3f87068a32b46924baedfe936b97c2194"
+  },
+  "mutable_root_documents_not_dependency": true,
+  "register_recipes": 3,
+  "semantic_profiles": 1,
+  "full_original_ABI_proved": false,
+  "callback_lifetime_proved": false,
+  "native_candidate_promoted": false,
+  "new_BIN": false,
+  "goal_status": "active"
+}

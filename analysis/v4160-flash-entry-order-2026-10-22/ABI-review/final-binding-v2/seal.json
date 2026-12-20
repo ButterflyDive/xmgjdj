@@ -1,0 +1,43 @@
+{
+  "schema": "final-frozen-CLI-independent-ABI-binding-v2-seal",
+  "passed": true,
+  "members": [
+    {
+      "path": "replay.py",
+      "bytes": 5393,
+      "sha256": "a1bde939e3b4b39cd0038950f7235927d6b05229737601bae8ba28299ea9946f"
+    },
+    {
+      "path": "report.json",
+      "bytes": 6755,
+      "sha256": "03e4fbddfa08ce12d846d3a5f0f568759ef6cff1118effeaee35703553fb9269"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1483,
+      "sha256": "76f7a1e87377edf03343087d56b546df8eeec72ef1cf223f3fb956f3f936a2e7"
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "bytes": 1483,
+      "sha256": "76f7a1e87377edf03343087d56b546df8eeec72ef1cf223f3fb956f3f936a2e7"
+    },
+    {
+      "path": "readme.en.md",
+      "bytes": 1544,
+      "sha256": "a1eeebfacb44bbed2bde49288e9d01f33d5b61787b1ff048991817db913d69aa"
+    }
+  ],
+  "base_ABI_seal_sha256": "8ebc042584c195424f0ec1b137fa2666bc34017a91baa198e7aab18723606b12",
+  "previous_binding_seal_sha256": "f1e424c1180638b6bcf2aed685e3f21678dec99d7e5fd5ef981a0d9ecdd346d6",
+  "writers_stopped": true,
+  "normal_contracts": true,
+  "full_role_identity": false,
+  "pointwise_async_equivalence": false,
+  "full_image_integration": false,
+  "target_execution": false,
+  "emulation": false,
+  "network": false,
+  "hardware": false,
+  "new_BIN": false
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "TSL9-callframe-independent-host-seal-v1",
+  "members": [
+    {
+      "path": "README.md",
+      "bytes": 97,
+      "sha256": "0c0d82d5c3c78bbe8ab7a49b332526442c2c01f0632bd19da98fe155899333a7"
+    },
+    {
+      "path": "readme.en.md",
+      "bytes": 3317,
+      "sha256": "719844f491f35286796f707f1268d6b8fe92c82a8b545208c786c7cd08ccb42c"
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "bytes": 2827,
+      "sha256": "361f963fa2230c19c8f12139be6df54f809759739e997f3ef8f2a1354aaa37e2"
+    },
+    {
+      "path": "run-review.py",
+      "bytes": 10099,
+      "sha256": "665be2e729359cf62ab8a78ff55f7a7cdfc6796a2b29af7048788729a63f8653"
+    },
+    {
+      "path": "check-review.py",
+      "bytes": 2777,
+      "sha256": "de2f3919c756876468b03e8ebfcaafe2ccce1c17cbd0373646ac226e6039dad3"
+    },
+    {
+      "path": "verify.sh",
+      "bytes": 310,
+      "sha256": "a850827dcecd38d3dd7e750a713fae5c288eb3f88729d4cd2f7673942695ca63"
+    },
+    {
+      "path": "review.json",
+      "bytes": 2520,
+      "sha256": "59604e3aaad6ad57a27128d6f1b15af8303c5e2905a1ca1ef0bf6fe861a43874"
+    },
+    {
+      "path": "receipts/94c3882ea7884190b445da2e41bf8607-c.json",
+      "bytes": 18783,
+      "sha256": "516a49b01ba135b50ae431da0cd52b8d338e97214ef31f3709e17f635a52f52e"
+    },
+    {
+      "path": "receipts/51f9451875854ba3907fae7618b91d44-cpp.json",
+      "bytes": 18847,
+      "sha256": "85bec144adece6311e20ccfc63d050e762f75c656e0c50944b1d277e3fad9a67"
+    }
+  ],
+  "target_execution": false,
+  "ISA_emulation": false,
+  "native_register_proof": false,
+  "hardware": false,
+  "OTA_ready": false
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "TSL9-adc-caller-integration-metadata-v1",
+  "members": {
+    "call_site.s": "4dfda8153bb0ce8d1b2ca00316be1a3e6c8878db7d9906ae5590412b112f9a12",
+    "caller.ld": "cd692828b695f18b43b2cc137dcfd8e4914a1644a4dd0bb7969f52d2d8858278",
+    "check.py": "d9b7379722296bd500038046e1ce5f7f13927e1ded89aa310e8be62ffeb99825",
+    "probe.py": "14e53c93f5901c87854f698626f93c55bd1ea9f711d3dace9e27a6c9d7bc9e52",
+    "readme.en.md": "8ef897f7f9343715344b71003a06373bf0fc0d7f69b1eac9d0ca12434318e2cf",
+    "README.md": "55a883b1e30cad4c0b4dbf47090bfe09df2bc63e489a2fe29711ff546b10ae7e",
+    "readme.zh-TW.md": "55a883b1e30cad4c0b4dbf47090bfe09df2bc63e489a2fe29711ff546b10ae7e"
+  },
+  "external_inputs": {
+    "analysis/v4160-adc-caller-2026-10-22/implementation/seal.json": "8c2bd7c61042a45112253c7192a39dd2ee0936c9465ba0ee1edc2308623260dd",
+    "analysis/v4160-adc-caller-2026-10-22/abi-review/seal.json": "4ec2d4d6d851e7f4b27477ef336da273548889341c3476f4cc278fbcb31d248b",
+    "analysis/v4160-adc-config-2026-10-22/parent-seal.json": "89e497ff612b2ba302da3c6e38b33955804dea32ce22b7f2afc7317ed2e3815d",
+    "analysis/v4160-ota-source-wiring-2026-10-22/parent-seal.json": "97e8bef8c2ba3d64d6eda2520f8ae9f3f87068a32b46924baedfe936b97c2194"
+  },
+  "metadata_only_by_default": true,
+  "full_original_callee_ABI_proved": false,
+  "full_image_provenance_proved": false,
+  "hardware_OTA_proved": false,
+  "rebuilt_flashable_BIN": false
+}

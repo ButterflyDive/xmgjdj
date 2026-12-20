@@ -1,0 +1,881 @@
+{
+  "schema": "TSL9-event-callback-destination-v1",
+  "passed": true,
+  "files": {
+    "README.md": "1b0df876e95a32d6a096a72dfcc47f6204d8a57f7e13c234c06aee3c58eef802",
+    "readme.zh-TW.md": "1b0df876e95a32d6a096a72dfcc47f6204d8a57f7e13c234c06aee3c58eef802",
+    "readme.en.md": "6c026ef864b10c6bcce2b906521b4e5195e87913b379a8593d2f00d8edcc9734",
+    "readme.zh-CN.md": "25f051847be41bca79a3216fa10599dcd1d4d60aece49c37884990c5cf458b75",
+    "docs/verified-milestones.zh-TW.md": "27ad63491917bd3e27c94c984215d9b3a94bec6f02db93d1dc54f46a9c2e93af",
+    "docs/verified-milestones.en.md": "36098dca13e0d51c3a2e9c7004a01fa72a216f0549c557f8ca1b71f548786313",
+    "experiments/tsl9-v4160-event-callback/.gitignore": "c7cd0fc55d4b88bc4ed87b1cdc33670d9046174ab762188a0f2ce10290bb56e0",
+    "experiments/tsl9-v4160-event-callback/readme.en.md": "2fbd85fc275bbde839a52fd201d2cc20ec0420879b79d1f2b6bbb674a91e1a38",
+    "experiments/tsl9-v4160-event-callback/README.md": "a7cc2532c7db2e47c2409988999a0b502f20d2f7c445c07df7416a1d2d19ce34",
+    "experiments/tsl9-v4160-event-callback/readme.zh-TW.md": "a7cc2532c7db2e47c2409988999a0b502f20d2f7c445c07df7416a1d2d19ce34",
+    "experiments/tsl9-v4160-event-callback/verify.py": "1c298ef0231fc681f7594e0dea100bbd0ac7e3a879f452f0eac202e8ae2bb134",
+    "experiments/tsl9-v4160-event-callback/verify.sh": "c7500d9a450c3567c2a29e102473c7ee5126825cce5207f8253b51359096be91",
+    "experiments/tsl9-v4160-event-callback/verify_host.py": "503827fc1c3dd40a91209b15385dc4ad719fa3297579fb4790131df0741df5d0",
+    "experiments/tsl9-v4160-event-callback/src/callback.c": "e72776b5850802eefb888ad36f7bbda64aa509390cd436a17c369df206c9dcf9",
+    "experiments/tsl9-v4160-event-callback/src/callback.h": "4c61e9746cb30b18c9ae5cabef1e5618bfd003379df47d34f17d668bf7fc9f0b",
+    "experiments/tsl9-v4160-event-callback/src/host_io.c": "96b63d9f28b32b2ce9e46c995bb0c4b7305c09106422cde08511e0390f74c63e",
+    "experiments/tsl9-v4160-event-callback/src/io.h": "7e481c6637ebb35c55be824b63f6044149cd4f1c09aac0429ec506a5ba87900f",
+    "experiments/tsl9-v4160-event-callback/tests/smoke.c": "3fcef2c6dfdc9b60531468a817d08e91223a280ff144d860d6b0152aff8d4763",
+    "analysis/v4160-event-callback-2026-10-22/readme.en.md": "a5087421446911b2538f9a04e839bd53b4f4679777f05ad8f91d0fb8ae88145e",
+    "analysis/v4160-event-callback-2026-10-22/README.md": "85e3437224584836fb2e9178a95af61879393fad55d357dd2993504fffc70fd0",
+    "analysis/v4160-event-callback-2026-10-22/readme.zh-TW.md": "85e3437224584836fb2e9178a95af61879393fad55d357dd2993504fffc70fd0",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/check.py": "a776392768cbd872d17ef3b8c95b6b8a832812ee599935205f87cbeb39d668d0",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/core-pins.json": "0cb5b3b5bc9e802aef0a73921a99fe36c0906920feecb41d9bd19bee5a832ec1",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/finalize.py": "ebf630e28c7adf89517277f5888fb4c810709a8cbee9b839e1797749aee1725d",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/independent_host.c": "264b4378b9799add1321f16b5914c4d303dfd8fdf25c677a55d9ad6ef5e83760",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/native.py": "ec333f3d28653c6e625a8c67e95cb1dd3a9621bb16ccfa2862ce47e7fb30abf7",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/readme.en.md": "02affe97b2e1629880ffe66a8a1235657e13520b6c14224763b4a9d6bcd66ba7",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/README.md": "f76b6f10f95feb94518975ce4d403d0f855961d9221533126c735f70486180dd",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/readme.zh-CN.md": "74a30591527fcda09935d5c0f31ebbdbe0615c7df5148233cc7025fa403862a6",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/readme.zh-TW.md": "f76b6f10f95feb94518975ce4d403d0f855961d9221533126c735f70486180dd",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/review-native.py": "9ffb8bb353e78360e6b6f0806eea440bad10aac622af6469f6244f835fb8df7c",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/review.py": "ead08155d8d5c489ff922619fce3bb6964f3eca779acf82f4e200f0a931f0d9c",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/review.sh": "7fcbe50b971de465bc13d24f7d6106685deeb55fb275a9a207bffc190eb3bea8",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/run-host.py": "eaa7cded576f0375340da500d194536e2ada5fb255b86e9ff2859e2ab626bb6d",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/run-host.sh": "fcb0f95e40ded646c3f009c7075a6f4fe82fa4171406feb1bf6377d5edbce278",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/seal.json": "cef4218a713f64be91c8a9d84906e77dbf0698f0b2a7a81a1f0395f4bb804e98",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/selected-c.json": "0d9af59e0065da9e2010019f51a405e286011306ebf6a3249ace74f1dbbaa6d1",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/selected-cpp.json": "bb63b4d0937d61414e1a52f9c4f931978c3bedc6c891f909aff9a3d4fdbf0c2b",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/selected-host-c.json": "6df1aeac4e06613fbce309f3346750e4feca6c082f1b435b66c33d71209427f5",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/selected-host-cpp.json": "ad630f8459db083843966c5d7c538cd1e7e27a06294300b5fc9fe0435aeac316",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/selected-native-c.json": "02e6ef4eff85c0b2da3ef6683758da5c89b0b34089482bb1b344a072d4f4293b",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/selected-native-cpp.json": "76c5832fa3b6449bf0a361f5b2982dd78e99b5e382bdf694fb880d81ee4ae227",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/source-proof.json": "e1341af8eddbd7d947055a069c6e4b849e617d3ed592a0614ee15ce9cd1ff869",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/source.py": "31323c1225fecad598d53ef2b14e7fdda380826b220d39a4b854eb750d03d7dc",
+    "analysis/v4160-event-callback-2026-10-22/ABI-review/summary.json": "5062964fdca6d40091ee9f6d628971f749f2e9875ad92683acbf80958f541044",
+    "analysis/v4160-event-callback-2026-10-22/entry-plan/check-metadata.py": "8941a6f98af9274749ed403125bb66825ea477f2e2d1de38605e03cdc87aee73",
+    "analysis/v4160-event-callback-2026-10-22/entry-plan/check.py": "ec15aac764ee59c525351d6e808ae44c9e3e2eff510b3d6eaff94e942e9242bc",
+    "analysis/v4160-event-callback-2026-10-22/entry-plan/readme.en.md": "c049bd345534688fe009edefabf737314029829a835bdf7b84a913c6f46c0de0",
+    "analysis/v4160-event-callback-2026-10-22/entry-plan/README.md": "425f65b461f63a8e0e0a4e16dc1996c8ec35c2886ae2ea1258898a78887665ac",
+    "analysis/v4160-event-callback-2026-10-22/entry-plan/readme.zh-TW.md": "425f65b461f63a8e0e0a4e16dc1996c8ec35c2886ae2ea1258898a78887665ac",
+    "analysis/v4160-event-callback-2026-10-22/entry-plan/seal.json": "43574e923106e07fba3b78d9b0b269cdd0cbed235e7697304274a4bc66f6d970",
+    "analysis/v4160-event-callback-2026-10-22/entry-plan/selected-original.json": "59cfac0e6026bd927371c3b0580a5239ef2b9f664e49eaeea4cba199c1a7aa9b",
+    "analysis/v4160-event-callback-2026-10-22/entry-plan/tool-observation.json": "8f32730c90158e8c3676f69e6fd3541a5949df0bc7b60b3be3dfebf0767a7c4d",
+    "analysis/v4160-event-callback-2026-10-22/implementation/check.py": "dd49e90b2b672f93f79dd535c2e9dd8a2d042fefe6067fd7e1f2eacd9c2d473a",
+    "analysis/v4160-event-callback-2026-10-22/implementation/check.sh": "3bb05cd7a5645fb39f4ba04f33c1293a54d15cae8dc587e0f6da6bde9bc8c774",
+    "analysis/v4160-event-callback-2026-10-22/implementation/compare_inline.py": "06304cf8e6ac387ef9a8dc1436087fbd23bea4f13795cf0f17a69f12092f4c14",
+    "analysis/v4160-event-callback-2026-10-22/implementation/probe_native.py": "ae45aa5b120f703c7d99dd2ce7df1aa4f54309b93a4b5b4db7c214092f37597e",
+    "analysis/v4160-event-callback-2026-10-22/implementation/readme.en.md": "83a53f93afbbdedd9dbc050d7c6d620ab7d15e808a5acd09f71a20ecafa02d4a",
+    "analysis/v4160-event-callback-2026-10-22/implementation/README.md": "c787b5c54f833c992834281faef0ffa7ef9f2a2e7cddd58f2cc2e3204c4d3c5a",
+    "analysis/v4160-event-callback-2026-10-22/implementation/readme.zh-TW.md": "c787b5c54f833c992834281faef0ffa7ef9f2a2e7cddd58f2cc2e3204c4d3c5a",
+    "analysis/v4160-event-callback-2026-10-22/implementation/results.json": "27dc62524f6e716720f8f01b71c32415efad2af7f44a045cb16f48b390195050",
+    "analysis/v4160-event-callback-2026-10-22/implementation/seal.json": "ba10071d511399e4be47c4cc7432121e0ddc386cd4a0b6f7abcabca5fe3935cf",
+    "analysis/v4160-event-callback-2026-10-22/implementation/seal.py": "a26d9ddc6d5717f7a3c833bc2c6890320639d6ce74fcc8f9e33a06fd550b2c88",
+    "analysis/v4160-event-callback-2026-10-22/implementation/verify_native.py": "783918ed872b02c62321d1997bb4be2db08447f0f1d1def10a722c209f06fa8f",
+    "analysis/v4160-event-callback-2026-10-22/implementation/receipts/host-c.json": "f9a7e364c01abf1f6622083cdcd595837ba6900889c3a960e37626840bb1a813",
+    "analysis/v4160-event-callback-2026-10-22/implementation/receipts/host-cpp.json": "4962969aeb362d02177a4940b4e489dbb4e949c63e012f4e6e76831308e9ae62",
+    "analysis/v4160-event-callback-2026-10-22/implementation/receipts/inline-comparison.json": "5a74151a6dcd7f0cee2c34b61385b83bbdc8d8cb868c94ca1921f81a34b66169",
+    "analysis/v4160-event-callback-2026-10-22/implementation/receipts/native-c.json": "6f12eb06c6e52ceb885a59d2c07bb6a8ebf91c0fc43b7b6e4e798710e72c1bf5",
+    "analysis/v4160-event-callback-2026-10-22/implementation/receipts/native-cpp.json": "ffb0c07547f0bc396b683e986aff8b4a573fb5ab948372351186009e1fc9a385",
+    "analysis/v4160-event-callback-2026-10-22/source-review/capture-source.py": "d0e575a640d97965a141d8419f0bdbf4dcb2951d35faf7f0af24300a570581de",
+    "analysis/v4160-event-callback-2026-10-22/source-review/capture.json": "2154e6df714b01fd10f8a81660ccee6a74eea4dd2ca7d0d53e56545fba2977fa",
+    "analysis/v4160-event-callback-2026-10-22/source-review/carrier-roles.json": "6566aee3f741bb31d1709af6af30df725e3c548dcb436ed438686764145c401d",
+    "analysis/v4160-event-callback-2026-10-22/source-review/check-source.py": "3a4f54667035a5ed722d59befa24ba0366e832d1a300fed725f49cbce675f185",
+    "analysis/v4160-event-callback-2026-10-22/source-review/check-source.sh": "63a2130e15a8a9cc5dea89c593cefe208a9200aaddbddce4b337331adecfbdc5",
+    "analysis/v4160-event-callback-2026-10-22/source-review/contracts.json": "42aaed4ab26ab8dec387a08f8cd75d7952d6397129ad7060d09ab2aa467a94ee",
+    "analysis/v4160-event-callback-2026-10-22/source-review/instructions.json": "f269b4091c82d540935b90d0a1d72c2ab9230cf78ef2640f969bfabb9a737448",
+    "analysis/v4160-event-callback-2026-10-22/source-review/llvm-disassembly.txt": "3984a6ae71c697a3f40418a7ad0040c00d73226cf41d4998483c54a9b2d6dba1",
+    "analysis/v4160-event-callback-2026-10-22/source-review/llvm_fields.py": "7b72096a5ee51b888422518f072fab0a83ffe9512e96e0311abd05419197fcc0",
+    "analysis/v4160-event-callback-2026-10-22/source-review/raw.py": "6d3c387695703e286429bcdb84a14833868ba6a9f37e03e78d3e1bd391388b7f",
+    "analysis/v4160-event-callback-2026-10-22/source-review/readme.en.md": "aa4afc25fc2f77da51dc8c784b95c66f2cd5b89037073dfd30304e87adc20edf",
+    "analysis/v4160-event-callback-2026-10-22/source-review/README.md": "05f82ac79b8925e3ecc8aa067c4ec1692eee338c12867aed66c003816a800c09",
+    "analysis/v4160-event-callback-2026-10-22/source-review/readme.zh-TW.md": "05f82ac79b8925e3ecc8aa067c4ec1692eee338c12867aed66c003816a800c09",
+    "analysis/v4160-event-callback-2026-10-22/source-review/seal-source.py": "753735a276b7201b6043d925c219130eb88cf27815ea87b340be04ae3a5eedba",
+    "analysis/v4160-event-callback-2026-10-22/source-review/seal.json": "f42e262c6b6c7a80fa3da77ce6af0b0df7ad70f6a8c9ff664b5eefa940554972",
+    "analysis/v4160-event-callback-2026-10-22/source-review/source-reconciliation.json": "917fa2525d0203a44a7017432c9c64399fb4cc1c08f16e1adc8da12c1793b02d",
+    "analysis/v4160-event-callback-2026-10-22/source-review/verification.json": "39a6ee9f3bc804a96edc6c73ce6c3adedbc016f7a5512be03984d88bb8cbf34f"
+  },
+  "backup": "${PROJECT_ROOT}\\.delivery-backups\\event-callback-712ea3b1023945179c4f8edcd6d23996",
+  "backups": {
+    "README.md": "5ad955dd67197046efa067799862388380b99f5d610243d6782092420f8e7394",
+    "readme.zh-TW.md": "5ad955dd67197046efa067799862388380b99f5d610243d6782092420f8e7394",
+    "readme.en.md": "b1e10bcae157bfb9ba36c968c9eea4caeb04e3b86415a769f108ed72e1e1bf32",
+    "readme.zh-CN.md": "d52aafdfdd8369467552ff33e2cf7fccf13a04d5fb75c62b954db349ddeea45d",
+    "docs/verified-milestones.zh-TW.md": "285fb2cfbc065b0d64732fe54985464f1b5ac896dd7190bb7c2e6ab53296faf4",
+    "docs/verified-milestones.en.md": "44de0a524f99ae0b2221df606449ac757209f971ac01b4d54d7ff39b50c4b1d3"
+  },
+  "fresh": {
+    "build": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c",
+    "independent_host_build": "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\build\\delivery-4df75fc1c32342cca9e0f25b0fba7717",
+    "commands": [
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\implementation\\check.py",
+          "--project-root",
+          "${PROJECT_ROOT}"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\implementation-metadata.log",
+        "sha256": "507609ce24060a32bb8805d84a0152adc8312ebafe1130d5008215956c557f0d",
+        "result": {
+          "passed": true,
+          "implementation_members": 15,
+          "model_members": 12,
+          "actual_build_archives_read": false,
+          "actual_replays": [],
+          "native_fit": false,
+          "original_ABI_admitted": false,
+          "full_image_changed": false,
+          "target_execution": false,
+          "hardware_OTA_proved": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\check.py",
+          "--project-root",
+          "${PROJECT_ROOT}"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\ABI-review-metadata.log",
+        "sha256": "5899b9522b5f83b673b5007bee15fe711f38a834bf2d280f4762108e56c97c94",
+        "result": {
+          "passed": true,
+          "mode": "metadata-only",
+          "members": 23,
+          "actual_original_firmware_read": false,
+          "actual_host_artifacts_replayed": false,
+          "actual_native_artifacts_read": false,
+          "original_full_ABI_admitted": false,
+          "placement_admitted": false,
+          "hardware_OTA_proved": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\entry-plan\\check-metadata.py"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\registration-metadata.log",
+        "sha256": "7e92ca6c28f8052860e5b94f572800c836dbe24febda91e613acf6a8e3106c6c",
+        "result": {
+          "passed": true,
+          "metadata_members": 7,
+          "actual_local_firmware_read": false,
+          "target_execution": false,
+          "installed_ROM_semantics_proved": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\source-review\\check-source.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--firmware",
+          "${PROJECT_ROOT}\\firmware-downloads\\legacy-options-2026-10-20\\BINs\\ID-2966-V4.1.60-decoded.bin"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\original-source.log",
+        "sha256": "c7f9ace20875d2211dd24955182e93683fc16fc736bec2031f4760fb6965c567",
+        "result": {
+          "passed": true,
+          "original_bytes": 632,
+          "raw_instructions": 217,
+          "direct_control_edges": 26,
+          "memory_instructions": 64,
+          "opaque_calls": 15,
+          "raw_semantic_controls_rejected": 26,
+          "known_external_address_RELA": 3,
+          "known_direct_call_incoming_RELA": 0,
+          "owned_RELA": 36,
+          "private_control_target_roles": 19,
+          "private_PCREL_anchor_roles": 5,
+          "actual_original_objects_replayed": 0,
+          "actual_current_model_source_identity_checked": 4,
+          "actual_native_or_HOST_replayed": false,
+          "whole_original_ABI_admitted": false,
+          "source_operands_rechecked": true,
+          "target_execution": false,
+          "ISA_emulation": false,
+          "network": false,
+          "hardware": false,
+          "controls": [
+            {
+              "PC": 34324,
+              "field": "immediate",
+              "bit": 2,
+              "original": -48,
+              "mutated": -16,
+              "rejected": true
+            },
+            {
+              "PC": 34326,
+              "field": "immediate",
+              "bit": 20,
+              "original": 16,
+              "mutated": 17,
+              "rejected": true
+            },
+            {
+              "PC": 34330,
+              "field": "rs2",
+              "bit": 2,
+              "original": 8,
+              "mutated": 9,
+              "rejected": true
+            },
+            {
+              "PC": 34352,
+              "field": "op",
+              "bit": 10,
+              "original": "srai",
+              "mutated": "srli",
+              "rejected": true
+            },
+            {
+              "PC": 34356,
+              "field": "op",
+              "bit": 13,
+              "original": "bge",
+              "mutated": "bgeu",
+              "rejected": true
+            },
+            {
+              "PC": 34374,
+              "field": "memory_width",
+              "bit": 12,
+              "original": 8,
+              "mutated": 16,
+              "rejected": true
+            },
+            {
+              "PC": 34382,
+              "field": "target",
+              "bit": 7,
+              "original": 34398,
+              "mutated": 36446,
+              "rejected": true
+            },
+            {
+              "PC": 34390,
+              "field": "immediate",
+              "bit": 20,
+              "original": 300,
+              "mutated": 301,
+              "rejected": true
+            },
+            {
+              "PC": 34402,
+              "field": "immediate",
+              "bit": 1,
+              "original": 104,
+              "mutated": 236,
+              "rejected": true
+            },
+            {
+              "PC": 34412,
+              "field": "immediate",
+              "bit": 1,
+              "original": 44,
+              "mutated": 96,
+              "rejected": true
+            },
+            {
+              "PC": 34438,
+              "field": "immediate",
+              "bit": 20,
+              "original": 8,
+              "mutated": 9,
+              "rejected": true
+            },
+            {
+              "PC": 34452,
+              "field": "rs2",
+              "bit": 20,
+              "original": 10,
+              "mutated": 11,
+              "rejected": true
+            },
+            {
+              "PC": 34478,
+              "field": "memory_width",
+              "bit": 12,
+              "original": 16,
+              "mutated": 8,
+              "rejected": true
+            },
+            {
+              "PC": 34516,
+              "field": "immediate",
+              "bit": 20,
+              "original": 2,
+              "mutated": 3,
+              "rejected": true
+            },
+            {
+              "PC": 34532,
+              "field": "rs2",
+              "bit": 20,
+              "original": 15,
+              "mutated": 14,
+              "rejected": true
+            },
+            {
+              "PC": 34536,
+              "field": "rs2",
+              "bit": 20,
+              "original": 22,
+              "mutated": 23,
+              "rejected": true
+            },
+            {
+              "PC": 34550,
+              "field": "op",
+              "bit": 30,
+              "original": "srai",
+              "mutated": "srli",
+              "rejected": true
+            },
+            {
+              "PC": 34554,
+              "field": "op",
+              "bit": 13,
+              "original": "bge",
+              "mutated": "bgeu",
+              "rejected": true
+            },
+            {
+              "PC": 34586,
+              "field": "op",
+              "bit": 13,
+              "original": "blt",
+              "mutated": "bltu",
+              "rejected": true
+            },
+            {
+              "PC": 34722,
+              "field": "rd",
+              "bit": 12,
+              "original": 1,
+              "mutated": 0,
+              "rejected": true
+            },
+            {
+              "PC": 34724,
+              "field": "rs2",
+              "bit": 1,
+              "original": 10,
+              "mutated": 18,
+              "rejected": true
+            },
+            {
+              "PC": 34760,
+              "field": "immediate",
+              "bit": 2,
+              "original": 1,
+              "mutated": 0,
+              "rejected": true
+            },
+            {
+              "PC": 34842,
+              "field": "memory_width",
+              "bit": 12,
+              "original": 16,
+              "mutated": 8,
+              "rejected": true
+            },
+            {
+              "PC": 34852,
+              "field": "memory_width",
+              "bit": 12,
+              "original": 16,
+              "mutated": 8,
+              "rejected": true
+            },
+            {
+              "PC": 34914,
+              "field": "immediate",
+              "bit": 2,
+              "original": 0,
+              "mutated": 1,
+              "rejected": true
+            },
+            {
+              "PC": 34948,
+              "field": "rs1",
+              "bit": 7,
+              "original": 15,
+              "mutated": 14,
+              "rejected": true
+            }
+          ],
+          "objects": []
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\entry-plan\\check.py",
+          "--firmware",
+          "${PROJECT_ROOT}\\firmware-downloads\\legacy-options-2026-10-20\\BINs\\ID-2966-V4.1.60-decoded.bin",
+          "--report",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\registration.json"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\registration.log",
+        "sha256": "447a43d67e84a26ffae99af90096234967517fc5fe05f0055ce2645103fe87e5",
+        "result": {
+          "passed": true,
+          "selected_instructions": 27,
+          "operand_controls_rejected": 27,
+          "callback_argument": "0x8614",
+          "buffer_argument": "0x2000B18C",
+          "count_argument": 2124,
+          "ROM_semantics_proved": false,
+          "hardware_OTA_proved": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\verify_host.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--language",
+          "both",
+          "--build-root",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\host"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\host.log",
+        "sha256": "282e95c2aea4686a034723865a921126f6432e9b83b8bbfdbbc50b83045a1edb",
+        "result": {
+          "passed": true,
+          "results": [
+            {
+              "mode": "c",
+              "receipt": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\host\\c\\verification.json",
+              "sha256": "c54c9484692d8d2290c45c4060772c52151e29fe47eee2f7633fc8efb996c4f0",
+              "tests": {
+                "groups": 1,
+                "cases": 12,
+                "checks": 34
+              }
+            },
+            {
+              "mode": "cpp",
+              "receipt": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\host\\cpp\\verification.json",
+              "sha256": "b3fa1540eec159ce387ee1a8d7bb3f2ad5b49a028148b280b7c53de17451aa19",
+              "tests": {
+                "groups": 1,
+                "cases": 12,
+                "checks": 34
+              }
+            }
+          ],
+          "target_execution": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\implementation\\verify_native.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--tool-dir",
+          "${LLVM_BIN}",
+          "--language",
+          "both",
+          "--build-root",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\native"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\native.log",
+        "sha256": "37e1e7c53deb5213a52b436abc6aef04a01f0ebd536ed9e055e146709fd57bee",
+        "result": {
+          "passed": true,
+          "results": [
+            {
+              "mode": "c",
+              "receipt": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\native\\c\\verification.json",
+              "sha256": "f5bbad2a5aa7e9a3dc2a7422ad4d9ec2452ff7c1bcc50bbfaa42ebd6836e1d98",
+              "native_bytes": 658,
+              "original_fit": false
+            },
+            {
+              "mode": "cpp",
+              "receipt": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\native\\cpp\\verification.json",
+              "sha256": "22db10a56aa2a0f6df654caba9e293a7463386bdd68d9d136859dffc7fa6f182",
+              "native_bytes": 658,
+              "original_fit": false
+            }
+          ],
+          "original_ABI_admitted": false,
+          "target_execution": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\run-host.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--language",
+          "both",
+          "--build-root",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\build\\delivery-4df75fc1c32342cca9e0f25b0fba7717"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\independent-host.log",
+        "sha256": "d2a6bf001d43a56e6a3ebd53663eddda9aed38c6e21f3d441a8e9240737b3a25",
+        "result": {
+          "passed": true,
+          "results": [
+            {
+              "mode": "c",
+              "receipt": "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\build\\delivery-4df75fc1c32342cca9e0f25b0fba7717\\c\\verification.json",
+              "sha256": "3e3e3d24cb7916aebf7ed8224949f4b99b91788309a0edb4be5283174cb4e879",
+              "tests": {
+                "cases": 23,
+                "checks": 3541,
+                "conditional_HOST_only": true,
+                "physical_GPR_or_ROM_proof": false
+              },
+              "compiled_semantic_controls": 3
+            },
+            {
+              "mode": "cpp",
+              "receipt": "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\build\\delivery-4df75fc1c32342cca9e0f25b0fba7717\\cpp\\verification.json",
+              "sha256": "95bc37443a2f991023a1326cbebb1d2744ec1d90897d4c2705fde86433c224a5",
+              "tests": {
+                "cases": 23,
+                "checks": 3541,
+                "conditional_HOST_only": true,
+                "physical_GPR_or_ROM_proof": false
+              },
+              "compiled_semantic_controls": 3
+            }
+          ]
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\verify_host.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--replay",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\host\\c\\verification.json"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\c-host-replay.log",
+        "sha256": "fe1a7cf452b99d5e97dd1dced0d7ee0d1dbd58c342bf9a27d3d6590a24b31e7d",
+        "result": {
+          "passed": true,
+          "receipt": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\host\\c\\verification.json",
+          "tests": {
+            "groups": 1,
+            "cases": 12,
+            "checks": 34
+          },
+          "actual_compiled_controls": 5,
+          "actual_build_archives_read": true,
+          "target_execution": false,
+          "native_ABI_proved": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\implementation\\verify_native.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--replay",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\native\\c\\verification.json"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\c-native-replay.log",
+        "sha256": "d836bbe203a28ffbc5c5bf27c37026760bc22e7f87bce334b14cc4023ec1f72d",
+        "result": {
+          "passed": true,
+          "receipt": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\native\\c\\verification.json",
+          "sha256": "f5bbad2a5aa7e9a3dc2a7422ad4d9ec2452ff7c1bcc50bbfaa42ebd6836e1d98",
+          "actual_native_artifacts_read": true,
+          "actual_bytes": 658,
+          "original_bytes": 632,
+          "original_fit": false,
+          "original_ABI_admitted": false,
+          "target_execution": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\run-host.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--replay",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\build\\delivery-4df75fc1c32342cca9e0f25b0fba7717\\c\\verification.json"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\c-independent-host-replay.log",
+        "sha256": "ccacbaf7f25323ec788434d54a1c0083c61c5bfce31ce0c4b9d08a80c7702267",
+        "result": {
+          "passed": true,
+          "actual_host_artifacts_replayed": true,
+          "mode": "c",
+          "tests": {
+            "cases": 23,
+            "checks": 3541,
+            "conditional_HOST_only": true,
+            "physical_GPR_or_ROM_proof": false
+          },
+          "compiled_semantic_controls": 3,
+          "host_executables_reparsed": 4,
+          "target_execution": false,
+          "physical_GPR_or_ROM_proof": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\review-native.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--folder",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\native\\c",
+          "--receipt",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\c-independent-native.json"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\c-independent-native.log",
+        "sha256": "7956208e1e37950a60aec3d9170c3d93995d5f363093fbd57ac353fd2c5c716c",
+        "result": {
+          "passed": true,
+          "actual_native_artifacts_read": true,
+          "actual_native_artifacts_replayed": true,
+          "native_bytes": 658,
+          "fits_original_extent": false,
+          "original_full_ABI_admitted": false,
+          "placement_admitted": false,
+          "hardware_OTA_proved": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\review-native.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--replay",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\c-independent-native.json"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\c-independent-native-replay.log",
+        "sha256": "7956208e1e37950a60aec3d9170c3d93995d5f363093fbd57ac353fd2c5c716c",
+        "result": {
+          "passed": true,
+          "actual_native_artifacts_read": true,
+          "actual_native_artifacts_replayed": true,
+          "native_bytes": 658,
+          "fits_original_extent": false,
+          "original_full_ABI_admitted": false,
+          "placement_admitted": false,
+          "hardware_OTA_proved": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\verify_host.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--replay",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\host\\cpp\\verification.json"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\cpp-host-replay.log",
+        "sha256": "4f375a80ba36e8addec634873c6c96760b5b2d2a823610fa7a4bbc05d13c005d",
+        "result": {
+          "passed": true,
+          "receipt": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\host\\cpp\\verification.json",
+          "tests": {
+            "groups": 1,
+            "cases": 12,
+            "checks": 34
+          },
+          "actual_compiled_controls": 5,
+          "actual_build_archives_read": true,
+          "target_execution": false,
+          "native_ABI_proved": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\implementation\\verify_native.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--replay",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\native\\cpp\\verification.json"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\cpp-native-replay.log",
+        "sha256": "1365473d5fa3e8eac26dedfbf2e4b084615d2778a04c2b7f755d8ffdb099c361",
+        "result": {
+          "passed": true,
+          "receipt": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\native\\cpp\\verification.json",
+          "sha256": "22db10a56aa2a0f6df654caba9e293a7463386bdd68d9d136859dffc7fa6f182",
+          "actual_native_artifacts_read": true,
+          "actual_bytes": 658,
+          "original_bytes": 632,
+          "original_fit": false,
+          "original_ABI_admitted": false,
+          "target_execution": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\run-host.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--replay",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\build\\delivery-4df75fc1c32342cca9e0f25b0fba7717\\cpp\\verification.json"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\cpp-independent-host-replay.log",
+        "sha256": "24b597ecbcac96f132c9c00137a0301be9a8f14a286eb3fdb38ff8c52b93f5ef",
+        "result": {
+          "passed": true,
+          "actual_host_artifacts_replayed": true,
+          "mode": "cpp",
+          "tests": {
+            "cases": 23,
+            "checks": 3541,
+            "conditional_HOST_only": true,
+            "physical_GPR_or_ROM_proof": false
+          },
+          "compiled_semantic_controls": 3,
+          "host_executables_reparsed": 4,
+          "target_execution": false,
+          "physical_GPR_or_ROM_proof": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\review-native.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--folder",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\native\\cpp",
+          "--receipt",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\cpp-independent-native.json"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\cpp-independent-native.log",
+        "sha256": "7956208e1e37950a60aec3d9170c3d93995d5f363093fbd57ac353fd2c5c716c",
+        "result": {
+          "passed": true,
+          "actual_native_artifacts_read": true,
+          "actual_native_artifacts_replayed": true,
+          "native_bytes": 658,
+          "fits_original_extent": false,
+          "original_full_ABI_admitted": false,
+          "placement_admitted": false,
+          "hardware_OTA_proved": false
+        }
+      },
+      {
+        "argv": [
+          "${PYTHON}",
+          "-X",
+          "utf8",
+          "-B",
+          "${PROJECT_ROOT}\\analysis\\v4160-event-callback-2026-10-22\\ABI-review\\review-native.py",
+          "--project-root",
+          "${PROJECT_ROOT}",
+          "--replay",
+          "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\cpp-independent-native.json"
+        ],
+        "exit": 0,
+        "log": "${PROJECT_ROOT}\\experiments\\tsl9-v4160-event-callback\\build\\delivery-049f60fa802842a1a2d1d3f40112941c\\delivery-logs\\cpp-independent-native-replay.log",
+        "sha256": "7956208e1e37950a60aec3d9170c3d93995d5f363093fbd57ac353fd2c5c716c",
+        "result": {
+          "passed": true,
+          "actual_native_artifacts_read": true,
+          "actual_native_artifacts_replayed": true,
+          "native_bytes": 658,
+          "fits_original_extent": false,
+          "original_full_ABI_admitted": false,
+          "placement_admitted": false,
+          "hardware_OTA_proved": false
+        }
+      }
+    ],
+    "native_C_and_CPP_fresh": true,
+    "HOST_C_and_CPP_fresh": true,
+    "callback_native_bytes": 658,
+    "callback_original_bytes": 632,
+    "fits_original_extent": false,
+    "callback_image_integrated": false,
+    "original_ABI_proved": false,
+    "hardware_OTA_proved": false,
+    "new_BIN": false
+  },
+  "protected_files": 29542,
+  "target_ready": false,
+  "ota_verified": false,
+  "new_BIN": false,
+  "callback_image_integrated": false
+}

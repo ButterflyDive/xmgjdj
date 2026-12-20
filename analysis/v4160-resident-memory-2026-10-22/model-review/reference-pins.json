@@ -1,0 +1,9 @@
+{
+  "producer": "56fe273acc63087501d2569712cf809f9def199f51d622db1c409bafa1b3fd8a",
+  "native_receipts": {
+    "c": "c6edf94394b35b82897b62dce33bdad57cbdacf3795653580908ae7e971adad8",
+    "cpp": "bbc1978dfbec990148293b82196ff26b4da67730a1323e795253a33ddd57701f"
+  },
+  "old_fill_source_seal": "1205a20b4338922034bbb8727fb462491ba52da6499e81e359230dfa9364d975",
+  "old_copy_source_seal": "5b915632290d82c30545fa9ec517fc96bb67d706abf71f592e53354c3a622a8c"
+}

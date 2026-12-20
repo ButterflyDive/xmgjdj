@@ -1,0 +1,49 @@
+{
+  "schema": "TSL9-literal-interior-inventory-seal-v1",
+  "passed": true,
+  "members": [
+    {
+      "path": "scan.py",
+      "bytes": 5942,
+      "sha256": "48e5091b79cc8cc25a2f13abd90ea2dd4d9fb5af6cce470fcff9e711e24ca75f"
+    },
+    {
+      "path": "scan.sh",
+      "bytes": 324,
+      "sha256": "5941854498f72e646e85c2389fc0b96d324b50357b10ae09fa7d833950549d65"
+    },
+    {
+      "path": "report.json",
+      "bytes": 2303,
+      "sha256": "10d2f687826e93a8ef01167312899b2a4289d3b19ab8a130f3510985d6745b5b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1418,
+      "sha256": "f237ed7da4942bc31738e6f75b712aedf1aac847eec40ec38ca04250483333d1"
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "bytes": 1418,
+      "sha256": "f237ed7da4942bc31738e6f75b712aedf1aac847eec40ec38ca04250483333d1"
+    },
+    {
+      "path": "readme.en.md",
+      "bytes": 1499,
+      "sha256": "c40744a413d59e1d857ba9ab9cc54ab9aae15a2ccc85ad0f2824387c462d37e2"
+    },
+    {
+      "path": "seal.py",
+      "bytes": 1610,
+      "sha256": "b4abba3d3033c8a9f7e210ca04209589a55aadfd0ac63bf91bac035867489e4b"
+    }
+  ],
+  "source_scope": "literal U32LE carriers in three exact images only",
+  "computed_references_or_ROM_proved_absent": false,
+  "target_execution": false,
+  "ISA_emulation": false,
+  "hardware": false,
+  "network": false,
+  "new_BIN": false,
+  "OTA_ready": false
+}

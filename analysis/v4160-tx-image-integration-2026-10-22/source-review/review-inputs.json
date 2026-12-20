@@ -1,0 +1,18 @@
+{
+  "manifest_sha256": "f95e133f59ed9701b1ae6bb5187fb19f467cefc02bfed1063577bb6df42219a7",
+  "producer_runner_sha256": "1e67599d1290092f013d1dde69f8223e1bd7a8a2e3d2c648cfc302d7099c0fc9",
+  "ABI_checker_sha256": "129c5c2eb31160a02ea9d0a972a2bf749a81843abcb2b0aab92116945487ef75",
+  "producer_dependency_pins": {
+    "prototype.py": "e9ad568c6c43ab7820186aa421f2511e92879a3a655c34866dbf149d73dc49d1",
+    "tx_order.py": "90027238df804f4252fea688a0d4cd26d85a01110eaaaf8f9d6fc1f56ce03f52"
+  },
+  "selected_receipts": {
+    "c": "9b76a657fae241ab83a598ced274bbd819ffd45dc1c5133d33281f00311bb2e7",
+    "cpp": "1de21bcb781f1bb0718d008620eca555dd586a67c6ae650cb228510376afdc1c"
+  },
+  "selected_image_sha256": "28697eab551bd9b3ca74a69c44db24fc02e07bedbb5bf02380e4bcb1a390ce89",
+  "selected_image_bytes": 76800,
+  "original_BIN_codegen_input": false,
+  "baseline_object_required_for_portable_check": false,
+  "actual_archives_published_in_this_seal": false
+}

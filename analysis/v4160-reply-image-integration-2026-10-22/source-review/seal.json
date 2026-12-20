@@ -1,0 +1,23 @@
+{
+  "schema": "ID2966-twelve-image-independent-source-review-seal-v1",
+  "members": {
+    "README.md": "83b210b3881e83023faccd927ec206b6e860552347478ae6d09550fd72c3b80b",
+    "readme.zh-TW.md": "83b210b3881e83023faccd927ec206b6e860552347478ae6d09550fd72c3b80b",
+    "readme.en.md": "888847aa20c675d5c73e905b74a09156b36e3dd65958e64119351522e59db839",
+    "source-inputs.py": "65a5534114ed3e901ddb2f5fc4361834e303255fe4cbd7bc6107d593e5d7ffb0",
+    "provenance.py": "d19e18ed6d6f7104791cba4563d9f6cf830dd426ad5070e5bcee70f23fe27bcb",
+    "countercases.py": "70f4606357face75eddcd31b872bc30195118c188a46a0d961d297ea06568342",
+    "check-review.py": "491b943b1051e0a38083941de6b335dd239b2fa6badf1479deb115ce020c57f2",
+    "check-review.sh": "accb4391b1430325760a21483b2fb17cdeaa6563fc89db9c1c412c3fdfb7d832",
+    "review-inputs.json": "9a171f535e01ac7567ad9683b27fe93be3c67ebb92ef323feb95c837eb4aef3e",
+    "selected-receipts.json": "407ce5aa019f1dead91f68999daf49d23c4e598eb629d6fb7658d1c31656fa33",
+    "results-c.json": "5c413ef2ff6f7302c97e293b58c7d56e7f08328d3d47ddce7011934b50d9e609",
+    "results-cpp.json": "e2f89340c4f4a167a567ec419a08ba5e42432a2eb25a4fbf0a1c09027a81fce3",
+    "seal-review.py": "ca056b0be061e7b866d607988b1f4ed1f24342a5b6e8b72b26abf63a32e4c650"
+  },
+  "generated_build_artifacts_published": false,
+  "default_actual_archive_replay": false,
+  "compiler_alone_order_claimed": false,
+  "target_execution": false,
+  "OTA_ready": false
+}

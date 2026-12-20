@@ -1,0 +1,17 @@
+{
+  "schema": "ID2966-page-reply-independent-host-code-review-v1",
+  "members": {
+    "README.md": "a7bfd813e8ea6264195b5c3471bb853ce04c0eee743a41ff72eafbcfe45a3db8",
+    "readme.zh-TW.md": "a7bfd813e8ea6264195b5c3471bb853ce04c0eee743a41ff72eafbcfe45a3db8",
+    "readme.en.md": "9a76f9c900220d6b78986da4a2dc8b8fa99d5bb40c72ebfc8b0a3b7203344c81",
+    "expected-effects.c": "bb235876010c57f8e0e435b7c9e9537de69dc1ff7c20e20e1dddf24cba8a36c9",
+    "run-effects.py": "f4f8cd2c38673eadb2bbb242c9997ceb03536426798ca429e9219ee136975233",
+    "run-effects.sh": "c83cd129901f74ea2dd4f5bd48333c785ae2a03503911c4a1d1304f1cc9b9e00",
+    "check-review.py": "e04dbce85aa75af908a62adae641f3a380e3f9838630abb6e99c588bf85b9ec4",
+    "check-review.sh": "accb4391b1430325760a21483b2fb17cdeaa6563fc89db9c1c412c3fdfb7d832",
+    "selected-receipts.json": "06974f1577dd37142dab11460d17e577459faddc02284cc4e796f1daa1ce6c43",
+    "seal-review.py": "ff85ff93a3c7a95659e1f24913ba319f73813ccac5512171daceb3c46b396638"
+  },
+  "generated_builds_published": false,
+  "native_proof_claimed": false
+}

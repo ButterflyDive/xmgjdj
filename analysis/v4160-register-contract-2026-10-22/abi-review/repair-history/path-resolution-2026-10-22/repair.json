@@ -1,0 +1,18 @@
+{
+  "repair": "Source-pin path mapping only; no native contract, mask, raw inventory or acceptance condition change",
+  "original_seal_sha256": "3ec7e618e4960916ebac54ebe2cde8a876514c18924486c06bf3e7d590492055",
+  "original_members": {
+    "review.py": "4b18eab6be9f425815bb7a6946826443c74b6008937160fbd18eebae5d7216dc",
+    "seal.json": "3ec7e618e4960916ebac54ebe2cde8a876514c18924486c06bf3e7d590492055"
+  },
+  "historical_actual_review_receipts": {
+    "review-compare-c.json": "87d011c3ad4381ae011f777bd1c2eefa2888d8443572a1caec418ca324a82d05",
+    "review-compare-cpp.json": "c89d0ae90545f8cf5849a38ffb0d74869ecc352c949780447c70976987d789f4",
+    "review-copy-c.json": "c3cb66e81b88c3b976e99e230f5490610f834da61631e17244a72b2035872268",
+    "review-copy-cpp.json": "eabe22845c48ad234f39ce984007d45d21aa302897c5fbd5baa19600220d5d65",
+    "review-fill-c.json": "0c45cf3c7308844c526eb0c9851f7d84e3ef7427fc882ad38cb478f83b35ec7d",
+    "review-fill-cpp.json": "9c67462525a4ff61ae280892601a6ad3c70ed6ef866100a677f6c801129a8461"
+  },
+  "new_compilation": false,
+  "new_mask": false
+}

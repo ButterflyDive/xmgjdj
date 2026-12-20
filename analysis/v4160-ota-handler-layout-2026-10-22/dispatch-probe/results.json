@@ -1,0 +1,23 @@
+{
+  "schema": "TSL9-single-switch-negative-v1",
+  "negative_result": true,
+  "promoted_model": false,
+  "results": [
+    {
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-ota-handler-layout-2026-10-22\\dispatch-probe\\build\\switch-v1\\c\\verification.json",
+      "sha256": "eeeaef7cc8fddd97dbc9529a6f8e0e703cab725900cb5be65e89df97cffb9fbc",
+      "metadata": "receipts/c.json"
+    },
+    {
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-ota-handler-layout-2026-10-22\\dispatch-probe\\build\\switch-v1\\cpp\\verification.json",
+      "sha256": "d367415ac225847ba5b0dde3710aef4b189a3c96c4bcd163e179ac79676fcf8e",
+      "metadata": "receipts/cpp.json"
+    }
+  ],
+  "baseline_payload_sha256": "b486c6eed0d3465c8947fd338e790f1441f29c64827a47b20e1fada18ff863af",
+  "source_sha256": "a3ee43f9c2efeceed6ea1026ae754f8d54e771f0c195d3199935aee09b404016",
+  "historical_archive_replay": false,
+  "BIN_exported": false
+}

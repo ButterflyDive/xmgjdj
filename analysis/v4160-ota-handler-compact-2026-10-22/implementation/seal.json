@@ -1,0 +1,105 @@
+{
+  "schema": "TSL9-compact-OTA-handler-implementation-seal-v1",
+  "members": {
+    "check.py": "30c56fa8c6cadb3a8d4c251dfc1682a383c3142611cb4007a694c878bbf9d0b9",
+    "check.sh": "ceaf0376b9fcee5ea8c6f37997c8e8c60ed42ef0d2240a7ef5b821b30b591752",
+    "hypotheses.json": "df3e39fda94aea52f12d1d16c3a702c7af25c3d8d4d399f1aedee9a36b38fcda",
+    "observations.json": "dc589da3ebffb4ee397abfec1d9bdbb7ad21594f30716777aee14949a2049715",
+    "readme.en.md": "440d7423b117b50d265f89fb79d03c51c6889e52484db1489b478d1915a2d452",
+    "README.md": "96e16f87b38938128351b78eed323522d3b89864365c0168bfe23e8575d7d4ab",
+    "readme.zh-TW.md": "96e16f87b38938128351b78eed323522d3b89864365c0168bfe23e8575d7d4ab",
+    "receipts/host-c.json": "339b41d77d1b8b0d4476ce4fec7b73595538ad7b86d66082f61e92bfe0152b6c",
+    "receipts/host-cpp.json": "ecc132ce713e226f93effa8e768c3591ab9e78d0c3782030eb0565a82d1f5a00",
+    "receipts/native-c.json": "37e142ab73e906f7efa43efc35d0e665de0e17429e7286900a5ac50c6ef5ad75",
+    "receipts/native-cpp.json": "2f42d18029167f087c2c91da0adc748f475b406e06be368ea9f9024494af5d94",
+    "results.json": "857ef72b058916552285dadb6ff7a5045ae365afe0ad7c19e43227e79e8eb7b6",
+    "verify_native.py": "fc3005e95419c73ab82a4554d3f0af5b3174b1a95736d52d656cefc5678289ab",
+    "verify_native.sh": "41f051ad62d6ff7edfd929807d2bde47fd6934e30cca3153f5f278182fd795b4"
+  },
+  "model_members": {
+    ".gitignore": "84fc43d5a4c0a60c5752c9719c8049d310699d222749abc31579aabe35d8aa14",
+    "readme.en.md": "243834928b39222b944836c3fd1843f4312c088c353dffb5c9f950e7680931c0",
+    "README.md": "933e9955288ebd3da9695608611bcd0063cfc9bf26dedd24c342c15e9bea6563",
+    "readme.zh-TW.md": "933e9955288ebd3da9695608611bcd0063cfc9bf26dedd24c342c15e9bea6563",
+    "src/host_io.c": "3285e6228573cb39e5b09a845450268a74c2fbfb475e2d95b3673dc22a7b3d1b",
+    "src/io.h": "0d54c0e7900b24b4a2d4e5e6153f30b2ffbcffdfbd5b195ca837d16eb319d5c1",
+    "src/ota_handler.c": "3c3df0dcbdc91ab798a67857e789b090342b6727651d095fd300f32ff04c423b",
+    "src/ota_handler.h": "fa6165d20e935b5c69dbab733c2340de13093a8827840bbffbce491bf9dd61de",
+    "tests/smoke.c": "10cee95c9a9d23b38b401de1063bc89f9c042fe37c81e3f69c3a438a91a7d983",
+    "verify.py": "c3541187ba941508a40be1173d39ad466de9e85a00e05f177d5431579e6cf14d",
+    "verify.sh": "b2909c89f2ec67605ea44611f80d3efebcfd7c9b54809155a540137d82084e61",
+    "verify_host.py": "4b08f17cd137ebe28ec7a45446d2c33d457de95c8af031be20779be4a2b553d3"
+  },
+  "dependencies": [
+    {
+      "paths": [
+        "experiments/tsl9-v4160-flash-register-prefix/verify_host.py"
+      ],
+      "sha256": "76c6d512164da18cd0fc4641940301f2df2362251c584de0e6b049c21d0ad189"
+    },
+    {
+      "paths": [
+        "scripts/portable_verify.py"
+      ],
+      "sha256": "93933fcb13a0fc45c9c5c82ebb1584a94298e28888d4f7f6a359237c7d3f8754"
+    },
+    {
+      "paths": [
+        "analysis/v4160-irq-native-2026-10-21/compiler-review/elf32.py",
+        "apk-analysis/tsl9-v4160-irq-native-2026-10-21/compiler-review/elf32.py"
+      ],
+      "sha256": "00a231e3bbd881a9961c12fefd15565364cd813250a46a7b20851a6b9f3a2141"
+    },
+    {
+      "paths": [
+        "analysis/v4160-ota-handler-2026-10-22/source-review/seal.json",
+        "apk-analysis/tsl9-v4160-ota-handler-2026-10-22/source-review/seal.json"
+      ],
+      "sha256": "7e32146e97e26f74eefa36fa8d8eab4d558dd1deae37e88bef8ccc4d8b059615"
+    },
+    {
+      "paths": [
+        "experiments/tsl9-v4160-ota-handler/src/ota_handler.c"
+      ],
+      "sha256": "17998205c781a9223a7d2eb01f9a4bbd7cc5cc3013336795bb76e0da6e0bf9d0"
+    },
+    {
+      "paths": [
+        "experiments/tsl9-v4160-ota-handler/src/io.h"
+      ],
+      "sha256": "64ef7d4de24543628ddee3254dacd5e79b3ac6a0950f504cad72c5ac880c3af5"
+    },
+    {
+      "paths": [
+        "experiments/tsl9-v4160-ota-handler/src/ota_handler.h"
+      ],
+      "sha256": "fa6165d20e935b5c69dbab733c2340de13093a8827840bbffbce491bf9dd61de"
+    },
+    {
+      "paths": [
+        "experiments/tsl9-v4160-ota-handler/src/host_io.c"
+      ],
+      "sha256": "3285e6228573cb39e5b09a845450268a74c2fbfb475e2d95b3673dc22a7b3d1b"
+    }
+  ],
+  "independent_seals": [
+    {
+      "scope": "callee-review",
+      "sha256": "5b915632290d82c30545fa9ec517fc96bb67d706abf71f592e53354c3a622a8c"
+    },
+    {
+      "scope": "ABI-review",
+      "sha256": "a84b537a764c149a0fd625b87614f9e1e1d26ae8f3b132ca6892a4204ec8a853"
+    }
+  ],
+  "callee_review_seal": "5b915632290d82c30545fa9ec517fc96bb67d706abf71f592e53354c3a622a8c",
+  "ABI_review_seal": "a84b537a764c149a0fd625b87614f9e1e1d26ae8f3b132ca6892a4204ec8a853",
+  "original_raw_source_seal": "7e32146e97e26f74eefa36fa8d8eab4d558dd1deae37e88bef8ccc4d8b059615",
+  "build_archives_published": false,
+  "historical_archive_replay": false,
+  "default_metadata_only": true,
+  "original_ABI_admitted": false,
+  "original_placement_admitted": false,
+  "BIN_exported": false,
+  "target_execution": false
+}

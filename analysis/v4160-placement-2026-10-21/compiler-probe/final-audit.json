@@ -1,0 +1,26 @@
+{
+  "schema": "TSL9-placement-bounded-compiler-probe-seal-v1",
+  "members": {
+    "probe_oz.py": "ab5888f1702b5ba30fae2b0d2fd768d86988eb4ec3f8be803e05faa2297fe947",
+    "probe_clock_oz.py": "80299aa1cd2250691bb408ffb726f40fa3e4f9f1504ca128f8f3a511b732f655",
+    "probe_thunks.py": "7732cfa32d9eca5dc0fcb83448e9f424ff4ab563c7ddc297734a957edf7e8339",
+    "check_probes.py": "f9291d3cb302f27399bc8b8e7c49f92993910fd505bc0aeebaa46b62305c259d",
+    "README.md": "571973752d95aa43f9d15b7b3b2451a0d41eb184a0cb8da9b806e5559ad97a5a",
+    "readme.en.md": "4f64e39fe351db4686aafe5d8f8087f3d3c2364299877394d17d17c97f24300d",
+    "readme.zh-TW.md": "3a76c2b457cbcdcfa9a2bf0ed2e80bf2e2abc026b97bac0d10363f84fa3b97cf",
+    "results.json": "91d4457194783d2aefd7d8a8e8af1b90768eebdcb9b456f19af18b12ff86483b",
+    "receipts/leaf-c.json": "207bfdf6d9997a3ecdc1a997b2ea572538148713a855f8012e058604752553cc",
+    "receipts/leaf-cpp.json": "59b0582ab339e3df9ecf3fce8e140372b4f947a353a5508d08749c0f060e7516",
+    "receipts/fragment-c.json": "6f6b6e95bbdbc77c4b56d31925a27878e76f21b562986333b1e7d721ac7a7369",
+    "receipts/fragment-cpp.json": "72d3d8b3f76dc8abb9754f852638e2c0c831a3bbd8c349a855f244f414ad2068",
+    "receipts/clock-c.json": "cd3d67be2c328bd48d4648ae7dab76b5a7fdd02d63dfcf4bae6e26a99a726d2e",
+    "receipts/clock-cpp.json": "91d29426aa18f3f4322f267aa99b73377461939a0ef9283ec82e3fc5ce063ec5",
+    "receipts/thunks.json": "985ce0af8660e450a7ca3cfa6532257401ceeb413adf8ba0aaee44dcadb6249e"
+  },
+  "selected_receipts": 7,
+  "RV32_executed": false,
+  "ISA_emulation": false,
+  "network": false,
+  "hardware": false,
+  "original_fixed_placement_proved": false
+}

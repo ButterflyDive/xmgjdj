@@ -1,0 +1,19 @@
+{
+  "schema": "TSL9-BLE-config-source-layout-seal-v1",
+  "members": {
+    "config_layout.c": "6775d1e3f6641d067e45ab4e6e6742bb0f6e7ca6763c455cdde7616efa87a0bc",
+    "probe.py": "89a456ccc9f7f0e987cd704a6ecd811b98092ababc3fb84723415467c5a81018",
+    "check.py": "0057119087b1a19f1917839e2e76101fb3ab8c1257d9b00a88c22ed2037ec1d1",
+    "source-ledger.json": "aeb80cf456095bdc5be77959093092bea6f5cf6b3ba29bea85a4c94f7d17fa35",
+    "README.md": "3f31905621909a6a79b98eb9d657cba7ea63af0abbd944c8bce9b360736427b5",
+    "readme.zh-TW.md": "3f31905621909a6a79b98eb9d657cba7ea63af0abbd944c8bce9b360736427b5",
+    "readme.en.md": "59921e0e1093f5239d1a3b81ace5c1a31bcdb5cc375fcf4b527348992899e463",
+    "selected.json": "26da21f79dec1c06640b028dd8df5d872962c6fb80b2dd85d1bdd1b6a636adab"
+  },
+  "external_inputs": {
+    "analysis/v4160-ota-source-wiring-2026-10-22/allocator-review/check.py": "c65cb2622eeade943b85aed00ca23a16552b64e229a0fbd839599f537de6fe6a",
+    "analysis/v4160-ota-source-wiring-2026-10-22/allocator-review/seal.json": "e039ece24d70ee9c3b78a64d6d3b58b052ed3e08161a70aa89bd20ef9089999e"
+  },
+  "metadata_default_is_not_actual_replay": true,
+  "call_effects_or_hardware_proved": false
+}

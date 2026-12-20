@@ -1,0 +1,33 @@
+{
+  "schema": "TSL9-OTA-handler-parent-seal-v1",
+  "members": {
+    "README.md": "7f0de9980b3dc15e2136614f80a9edb08e62a16cd4b9629d00fd37d9421b6ebc",
+    "readme.zh-TW.md": "7f0de9980b3dc15e2136614f80a9edb08e62a16cd4b9629d00fd37d9421b6ebc",
+    "readme.en.md": "1938e59bc7420fb823d11de38fef2e65ebe7d87e911dc82d074de443fadc9f92",
+    "plan.zh-TW.md": "92352a638cc1389221d8f05c26c1f292f2360f73e3e27573fed5ac6ae7bbfe3c",
+    "plan.en.md": "a70b9a83198561b8b9a3b627c4c20f4f2d5af18ff3512662515e7363bf70b6c1",
+    "status.zh-TW.md": "a45877ceb385988c0f486710b6753982c47b72d1783bf5f5f1967cdd40dbe210",
+    "status.en.md": "eefde99a98f5ba4d1d61d4fd9eb15f9b198da6a536ac91686d14e620be8fd33a",
+    "existing-providers.json": "dd7f9bc65745c26f7df311dd7d5a8a0a901556b4b954fdad06eaf489cdc0e888",
+    "check-parents.py": "c2251ebe77aec3639d6fbbe5aa88eca7c925943429d42dc0ea9bd3f78fd91da9",
+    "implementation/seal.json": "2ccd03b6a759c9e1abdc205f6353efbc3f14ae658fe595d168086fa56c1e9f77",
+    "source-review/seal.json": "7e32146e97e26f74eefa36fa8d8eab4d558dd1deae37e88bef8ccc4d8b059615",
+    "ABI-review/seal.json": "476a40066190de1e5528c7a71afb0c13c5913c60d5ecdf7b2256337abeb16717"
+  },
+  "external_inputs": {
+    "README.md": "95fa32755616db2763b71107235f756957adfb2c46c5fd5219e4a9550f3e6298",
+    "readme.zh-TW.md": "95fa32755616db2763b71107235f756957adfb2c46c5fd5219e4a9550f3e6298",
+    "readme.en.md": "f27e1197661004e475ac08697c71bb48f635cc9142486ad09ef970edacaea9eb",
+    "readme.zh-CN.md": "546d8c89c759ed79963ee24870ddbecc81395454349e017228cf6c2c1523091c",
+    "docs/verified-milestones.zh-TW.md": "2f2804caa00c96fb41d0a04e7a37595370685ad9e161e8d2338c13a0b12d598f",
+    "docs/verified-milestones.en.md": "53d581d7eb0d7d1d7d5d2312fa002c1d834c8eeaefc63fa91851c19fcd25899e",
+    "analysis/v4160-notification-callees-2026-10-22/README.md": "044db883b059b1421c4a1edf50970e59384bc28948db09f848c82318c869a54d",
+    "analysis/v4160-notification-callees-2026-10-22/readme.zh-TW.md": "044db883b059b1421c4a1edf50970e59384bc28948db09f848c82318c869a54d",
+    "analysis/v4160-notification-callees-2026-10-22/readme.en.md": "8b4dc78f29e04fee5c8d1bb52dc59bc2497fe743a7e17701c2fae7788d2faa5b",
+    "analysis/v4160-notification-callees-2026-10-22/candidate-review/seal.json": "f876916619702e99e77aae48c2d2cbeb6542818d9d9b58f1b05a1abf681306e4"
+  },
+  "metadata_only": true,
+  "original_ABI_admitted": false,
+  "placement_admitted": false,
+  "new_BIN": false
+}

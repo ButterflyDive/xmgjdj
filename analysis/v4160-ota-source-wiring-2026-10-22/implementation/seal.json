@@ -1,0 +1,103 @@
+{
+  "schema": "TSL9-real-source-wiring-implementation-seal-v1",
+  "members": {
+    "check.py": "10ad9460993522b03951c630a87caa3449024f16400fcbf807c4583b6c71a7f0",
+    "check.sh": "ceaf0376b9fcee5ea8c6f37997c8e8c60ed42ef0d2240a7ef5b821b30b591752",
+    "observations.json": "4cec338cf837ec456ba5ae4b8cef3ae55b1715477bac58c991facb1af618216b",
+    "prototype.py": "468db42dd106c0520e3ecb623cff078a006efaa4eba8b1a3da55970f65170652",
+    "readme.en.md": "ae9dd5d2d238f2d50de9ee350ccf9f783f665fccd8ae2f6ad7e1ba9fb08a88f5",
+    "README.md": "50c01d14051ab5058966fda3c286fe8ac8cc0bb755800725a3ec93ea4b48eb3c",
+    "readme.zh-TW.md": "50c01d14051ab5058966fda3c286fe8ac8cc0bb755800725a3ec93ea4b48eb3c",
+    "receipts/c.json": "b141c6bec04d84dece53f60ffafb5fbab9aef2c5d6ef7ad5194ff5927cbce236",
+    "receipts/cpp.json": "f129aa9210dbd84f6bf7efaa28d5ade6d285ed5fb5af5d0179ca664d9d24e9a7",
+    "receipts/prototype-c.json": "49057732dbb7f26d17fc49e778938df09c16dcfe3d3642c63e6fe8b14a4546bd",
+    "receipts/prototype-cpp.json": "1423f0c3eee66f72c30a24ed38e5dd3fca023691cc64fad14420e217d0c2520e",
+    "results.json": "de77e53880d19024c821250c8fce9314bd92b1f50e787a9bf5fc2a569139900d",
+    "verify_image.py": "69c401b850a031335fabf395223223461ffe980f3a19e9968d26654857383939",
+    "verify_image.sh": "9caa75251ba80c26efea83ee8e71cf52d1e8e621ebed491ec1a84e1617dc2b9c"
+  },
+  "model_members": {
+    ".gitignore": "84fc43d5a4c0a60c5752c9719c8049d310699d222749abc31579aabe35d8aa14",
+    "extension.ld": "6a88b4829913331d80e13d0ccbf473023bb30f5ae6214bc26013f51c2e98f958",
+    "readme.en.md": "4948c465ee7abe01f296bd2c82171e89069a924b93866f5740120c6446cc926a",
+    "README.md": "2d1bdc90b9dfc36fe224abf8d4e51b059091353917f6d14c48af73c8bd9fd18b",
+    "readme.zh-TW.md": "2d1bdc90b9dfc36fe224abf8d4e51b059091353917f6d14c48af73c8bd9fd18b",
+    "src/native_alias.c": "4a030fde1d21b76470ab203d0ceb128c197cc4a6dadd8ef906b1b75ac9ec8cb0",
+    "src/page_tail.S": "f2b73f1f541aba166f072e26c06ada37972c88fc90007b520d8b2febd88f8a95",
+    "verify.py": "ad1a37a20d4c8ede01e2111124af52f90e8b10d06eaed9993918873669dac2ef",
+    "verify.sh": "b2909c89f2ec67605ea44611f80d3efebcfd7c9b54809155a540137d82084e61"
+  },
+  "dependencies": [
+    {
+      "paths": [
+        "analysis/v4160-irq-native-2026-10-21/compiler-review/elf32.py",
+        "apk-analysis/tsl9-v4160-irq-native-2026-10-21/compiler-review/elf32.py"
+      ],
+      "sha256": "00a231e3bbd881a9961c12fefd15565364cd813250a46a7b20851a6b9f3a2141"
+    },
+    {
+      "paths": [
+        "analysis/v4160-ota-handler-compact-2026-10-22/implementation/verify_native.py",
+        "apk-analysis/tsl9-v4160-ota-handler-compact-2026-10-22/implementation/verify_native.py"
+      ],
+      "sha256": "fc3005e95419c73ab82a4554d3f0af5b3174b1a95736d52d656cefc5678289ab"
+    },
+    {
+      "paths": [
+        "experiments/tsl9-v4160-tx-image-integration/original-image-layout.ld"
+      ],
+      "sha256": "651a8f14d09e373cb5523ec12f97d1fcce3ff26a51b3d835ae55d0239945507b"
+    },
+    {
+      "paths": [
+        "analysis/v4160-ota-handler-compact-2026-10-22/implementation/seal.json",
+        "apk-analysis/tsl9-v4160-ota-handler-compact-2026-10-22/implementation/seal.json"
+      ],
+      "sha256": "d8fbefe2907c8271a42f135246ecaa5df37a087081a48b161162750d00fcc692"
+    },
+    {
+      "paths": [
+        "analysis/v4160-tx-image-integration-2026-10-22/implementation/seal.json",
+        "apk-analysis/tsl9-v4160-tx-image-integration-2026-10-22/implementation/seal.json"
+      ],
+      "sha256": "d0b8c98f5d9a552f21850722937b941c7d4e8c8efa053e106c7942130233202a"
+    },
+    {
+      "paths": [
+        "experiments/tsl9-v4160-ota-handler-compact/src/ota_handler.c"
+      ],
+      "sha256": "3c3df0dcbdc91ab798a67857e789b090342b6727651d095fd300f32ff04c423b"
+    },
+    {
+      "paths": [
+        "experiments/tsl9-v4160-ota-handler-compact/src/ota_handler.h"
+      ],
+      "sha256": "fa6165d20e935b5c69dbab733c2340de13093a8827840bbffbce491bf9dd61de"
+    },
+    {
+      "paths": [
+        "experiments/tsl9-v4160-ota-handler-compact/src/io.h"
+      ],
+      "sha256": "0d54c0e7900b24b4a2d4e5e6153f30b2ffbcffdfbd5b195ca837d16eb319d5c1"
+    }
+  ],
+  "independent_seals": [
+    {
+      "scope": "ABI-review",
+      "sha256": "b853981f3b6452851040dce0ead4b9ae180b3492d6039ed239af4301b2d69391"
+    },
+    {
+      "scope": "allocator-review",
+      "sha256": "e039ece24d70ee9c3b78a64d6d3b58b052ed3e08161a70aa89bd20ef9089999e"
+    }
+  ],
+  "default_metadata_only": true,
+  "build_archives_published": false,
+  "source_entry_wired": true,
+  "ROM_provider": false,
+  "installed_ROM_proved": false,
+  "Flash_NV_free_proved": false,
+  "original_ABI_admitted": false,
+  "hardware_OTA_proved": false,
+  "target_execution": false
+}

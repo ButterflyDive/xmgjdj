@@ -1,0 +1,4 @@
+#!/bin/sh
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+set -eu
+exec "${PYTHON:-python3}" -B "$(dirname "$0")/build-host.py" "$@"

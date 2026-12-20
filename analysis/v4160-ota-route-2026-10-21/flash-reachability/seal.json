@@ -1,0 +1,15 @@
+{
+  "schema": "ID2966-V4160-original-OTA-flash-reachability-seal-v1",
+  "passed": true,
+  "files": {
+    "flash-route.json": "d5b8b7f5cff20bddb2c29ac78e9a93f687d006dcf1911a014032c85d3af1ee8d",
+    "inspect-flash-route.py": "c32de11e29b38ce4deef456519b37fa023264f5b5eb23aa32c445ba1f368da2b",
+    "README.md": "1abe10622f94a85cb5d0ccdbea45b95db579c1596a7de179a91269017504285a"
+  },
+  "writers_stopped": true,
+  "network": false,
+  "target_execution": false,
+  "emulation": false,
+  "hardware": false,
+  "native_BIN": false
+}

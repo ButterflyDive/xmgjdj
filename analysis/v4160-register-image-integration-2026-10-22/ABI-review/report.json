@@ -1,0 +1,60 @@
+{
+  "ISA_emulation": false,
+  "compiler_alone_emitted_final_save_order": false,
+  "default_actual_build_replayed": false,
+  "excluded": [
+    "preliminary-c.json",
+    "preliminary-cpp.json",
+    "all generated build artifacts"
+  ],
+  "hardware_ROM_or_OTA_proof": false,
+  "metadata_only_default": true,
+  "network": false,
+  "original_image_sha256": "0ee64183daaa140acac7dbb6c0f7c26d1fe625344ed158151731a9b2632fb667",
+  "passed": true,
+  "readable_C_reconstruction_covers_all_application": false,
+  "receipts": {
+    "c": {
+      "path": "receipts/c.json",
+      "producer": {
+        "manifest_sha256": "2ac3a0e317f7e67d30306be8e50e4ed53e9f794596a12ae5a29ab3ced14047d0",
+        "mode": "c",
+        "receipt_sha256": "a3c4adfdec77c0400d85c5735ef40672cece29f2d1138c9f7828d63b77532c75",
+        "runner_sha256": "93100f6512b513a8e2757476a5d7b9c02aeb8ae97736cdeec83f3da259142e33"
+      },
+      "sha256": "ed48612a74dc7e34833f38e23386567987acfb77aedd28fe7151c8004962aa1b"
+    },
+    "cpp": {
+      "path": "receipts/cpp.json",
+      "producer": {
+        "manifest_sha256": "2ac3a0e317f7e67d30306be8e50e4ed53e9f794596a12ae5a29ab3ced14047d0",
+        "mode": "cpp",
+        "receipt_sha256": "81bb34a75d4847c844bd8b32a1fe7d0b8ead50d877e9e92170d11fd38e4f1b61",
+        "runner_sha256": "93100f6512b513a8e2757476a5d7b9c02aeb8ae97736cdeec83f3da259142e33"
+      },
+      "sha256": "a7b48fd54b166b88cea9d7435cb70f14367d60bd3139df55f62bc39ea31855d0"
+    }
+  },
+  "recorded_JALs": 11,
+  "recorded_LOADs": 15,
+  "recorded_allocations": 691,
+  "recorded_bounded_new_controls_per_mode": 5,
+  "recorded_canonical_bindings": 53,
+  "recorded_compilation_units_per_mode": 42,
+  "recorded_differences": 0,
+  "recorded_image_bytes": 76800,
+  "recorded_incoming": 20,
+  "recorded_outside_RELA": 8259,
+  "recorded_outside_storage": 680,
+  "recorded_private_branch_discharges": 10,
+  "recorded_producer_artifacts_per_mode": 201,
+  "recorded_recipe_count_per_mode": 57,
+  "recorded_scheduling_changed_bytes": 14,
+  "recorded_total_RELA": 8270,
+  "recorded_typed_bytes": 526,
+  "recorded_typed_functions": 11,
+  "schema": "TSL9-register-image-independent-ABI-metadata-summary-v1",
+  "sealed_generated_build_artifacts": false,
+  "target_execution": false,
+  "unknown_computed_incoming_absence_proved": false
+}

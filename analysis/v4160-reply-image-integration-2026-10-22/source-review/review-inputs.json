@@ -1,0 +1,17 @@
+{
+  "schema": "ID2966-twelve-image-final-reviewed-inputs-v1",
+  "manifest_sha256": "2bac53620548772e2e06197dd52b9e0ca6e50a7f88d27b6f39fd1fddf2ac3f78",
+  "producer_runner_sha256": "540b2cf1627ebd603760b673738437691c416225ae389dfc36c1de8ecdc8e215",
+  "ABI_checker_sha256": "bbd6a2ed530e299e53aae8980dc02c39ef5640f6df70b1452515846b6f9319cc",
+  "image_plan_seal_sha256": "ddac5dcc40bd6395fa783e98f278b494eac3ac9988ecf5fecdeb92ed9cee3694",
+  "incoming_call_correction_seal_sha256": "d624d83db7e8a8d543833b844f8ee007af4c045d9f9ef179c4e01dde65950df9",
+  "compiler_profile_references": {
+    "prior_eight_provider_pipeline": "93100f6512b513a8e2757476a5d7b9c02aeb8ae97736cdeec83f3da259142e33",
+    "standalone_reply": "d80564844da68c0946e53395b64a08c7e4c169b416088a849043861592a4b90d"
+  },
+  "published_generated_build_artifacts": false,
+  "default_mode": "source and selected metadata; no actual archived build replay",
+  "target_execution": false,
+  "hardware": false,
+  "OTA_ready": false
+}

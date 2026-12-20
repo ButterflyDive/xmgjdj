@@ -1,0 +1,20 @@
+{
+  "schema": "TSL9-TX-full-image-selected-v1",
+  "results": [
+    {
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-tx-image-integration\\build\\formal-v1\\c\\verification.json",
+      "sha256": "9b76a657fae241ab83a598ced274bbd819ffd45dc1c5133d33281f00311bb2e7",
+      "metadata": "receipts/native-c.json"
+    },
+    {
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-tx-image-integration\\build\\formal-v1\\cpp\\verification.json",
+      "sha256": "1de21bcb781f1bb0718d008620eca555dd586a67c6ae650cb228510376afdc1c",
+      "metadata": "receipts/native-cpp.json"
+    }
+  ],
+  "image_sha256": "28697eab551bd9b3ca74a69c44db24fc02e07bedbb5bf02380e4bcb1a390ce89",
+  "whole_original_ABI_admitted": false,
+  "hardware_OTA_proved": false
+}

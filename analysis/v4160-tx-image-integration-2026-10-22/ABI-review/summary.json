@@ -1,0 +1,40 @@
+{
+  "schema": "TSL9-TX-full-image-independent-summary-v1",
+  "selected": {
+    "c": {
+      "folder": "experiments/tsl9-v4160-tx-image-integration/build/formal-v1/c",
+      "producer_receipt_sha256": "9b76a657fae241ab83a598ced274bbd819ffd45dc1c5133d33281f00311bb2e7",
+      "independent_receipt_sha256": "13c1b97eb6e91ced819864411b3653d53566b523a484583ad76987a0191734e0",
+      "allocations": 691,
+      "total_RELA": 8261,
+      "recorded_boundary_refs": 30,
+      "negative_controls": 9,
+      "image": "28697eab551bd9b3ca74a69c44db24fc02e07bedbb5bf02380e4bcb1a390ce89"
+    },
+    "cpp": {
+      "folder": "experiments/tsl9-v4160-tx-image-integration/build/formal-v1/cpp",
+      "producer_receipt_sha256": "1de21bcb781f1bb0718d008620eca555dd586a67c6ae650cb228510376afdc1c",
+      "independent_receipt_sha256": "151f2b52b81c98bf136d8884d35b2717dd40a0d4dd495e09451db8adc4082188",
+      "allocations": 691,
+      "total_RELA": 8261,
+      "recorded_boundary_refs": 30,
+      "negative_controls": 9,
+      "image": "28697eab551bd9b3ca74a69c44db24fc02e07bedbb5bf02380e4bcb1a390ce89"
+    }
+  },
+  "producer_runner_sha256": "1e67599d1290092f013d1dde69f8223e1bd7a8a2e3d2c648cfc302d7099c0fc9",
+  "independent_review_sha256": "129c5c2eb31160a02ea9d0a972a2bf749a81843abcb2b0aab92116945487ef75",
+  "baseline_sha256": "8dc4c64aa66aff78b4d47a773976488d0f344f340ae5bc164f196c451a24ac19",
+  "approved_nonoriginal_component_sha256": "8b129d84cbd65062315ec8197f7cbabb0eae7a4dfec4dca5bf39861851a525b9",
+  "generated_build_artifacts_included": false,
+  "default_mode": "metadata-only",
+  "actual_review_requires_explicit_folder_firmware": true,
+  "original_BIN_codegen_input": false,
+  "original_full_ABI_admitted": false,
+  "hardware_OTA_proved": false,
+  "recorded_boundary_refs": {
+    "outside_selected": 29,
+    "page_reply": 1,
+    "all_calls_enumeration": false
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "TSL9-independent-reply-object-selected-v1",
+  "results": [
+    {
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-reply-object\\build\\owned-word-v1\\c\\verification.json",
+      "sha256": "3fa7b86ac442a69f1117339c6627258f484962515af4b5e3fbf6eeb92e59e0a9",
+      "metadata": "receipts/native-c.json",
+      "current_source_replay": true
+    },
+    {
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-reply-object\\build\\owned-word-v1\\cpp\\verification.json",
+      "sha256": "acba56930b124bbc3611c127b79e47dee7d70b09be189f9ed450e23db360cbaf",
+      "metadata": "receipts/native-cpp.json",
+      "current_source_replay": true
+    }
+  ],
+  "historical_first_profile": [
+    {
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-reply-object\\build\\full-base-v1\\c\\verification.json",
+      "sha256": "876f6c1dd2c0579450a9f56d2a8918bfb4960702ca003c66e4eb68ad97e1c9ef",
+      "metadata": "receipts/historical-base-c.json",
+      "current_source_replay": false
+    },
+    {
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-reply-object\\build\\full-base-v1\\cpp\\verification.json",
+      "sha256": "877d72a4ba5b5d2b7917c786858370b523d1e6a9bcf4d29e5f827a6e51bdc775",
+      "metadata": "receipts/historical-base-cpp.json",
+      "current_source_replay": false
+    }
+  ],
+  "compiler_profiles": 2,
+  "baseline_recompiled": false,
+  "HOST_rerun": false,
+  "independent_reply_object_goal_achieved": true,
+  "original_ABI_admitted": false,
+  "original_placement_admitted": false,
+  "live_model_replaced": false,
+  "BIN_exported": false
+}

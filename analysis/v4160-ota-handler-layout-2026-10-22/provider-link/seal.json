@@ -1,0 +1,43 @@
+{
+  "schema": "TSL9-provider-partial-link-seal-v1",
+  "members": {
+    "check.py": "95b2819d1391ee7b5b35adaaa2f4eea2b8c5e5ff355089a0ef07f2109e8204dd",
+    "check.sh": "ceaf0376b9fcee5ea8c6f37997c8e8c60ed42ef0d2240a7ef5b821b30b591752",
+    "link.py": "91ba5fdf10cf75d4267c33346d324ad7de1710b49d03ef451024e1116a22df46",
+    "link.sh": "27566b9a542f9b65931641d3cc10fcf59cad6db579a66e076f3752f22ae3d1c8",
+    "readme.en.md": "c12033be2c82e944c3dcee68591e428f435c563430c0a56c0ec7de47c159f92e",
+    "README.md": "3069ff831eb145f5d3529254895c816ba076b313d3ea29efe8a053cf52898688",
+    "readme.zh-TW.md": "3069ff831eb145f5d3529254895c816ba076b313d3ea29efe8a053cf52898688",
+    "receipts/c.json": "62a34087470a345b230cd503808d08980e6c8f58bbe87f1d9eeb584603de24a3",
+    "receipts/cpp.json": "df35cf9203bb55e8f9e8bae782646491e9e85906fc1580c2b39735ae9fec1661",
+    "results.json": "349df1c57c71496e9ca2c8cb0010af1a8945e7b515c5626ec2c8b06dfacabd3f"
+  },
+  "dependencies": [
+    {
+      "paths": [
+        "analysis/v4160-irq-native-2026-10-21/compiler-review/elf32.py",
+        "apk-analysis/tsl9-v4160-irq-native-2026-10-21/compiler-review/elf32.py"
+      ],
+      "sha256": "00a231e3bbd881a9961c12fefd15565364cd813250a46a7b20851a6b9f3a2141"
+    },
+    {
+      "paths": [
+        "analysis/v4160-ota-handler-compact-2026-10-22/implementation/seal.json",
+        "apk-analysis/tsl9-v4160-ota-handler-compact-2026-10-22/implementation/seal.json"
+      ],
+      "sha256": "d8fbefe2907c8271a42f135246ecaa5df37a087081a48b161162750d00fcc692"
+    },
+    {
+      "paths": [
+        "analysis/v4160-tx-image-integration-2026-10-22/implementation/seal.json",
+        "apk-analysis/tsl9-v4160-tx-image-integration-2026-10-22/implementation/seal.json"
+      ],
+      "sha256": "d0b8c98f5d9a552f21850722937b941c7d4e8c8efa053e106c7942130233202a"
+    }
+  ],
+  "default_metadata_only": true,
+  "build_archives_published": false,
+  "entry_rerouted": false,
+  "final_image": false,
+  "target_execution": false
+}

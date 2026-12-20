@@ -1,0 +1,26 @@
+{
+  "schema": "TSL9-ADC-caller-independent-ABI-seal-v1",
+  "members": {
+    "actual-c.json": "68dbc8865098b03e4f1789805fe8122f0c22a020c9342ff59b24349bcb4715e5",
+    "actual-cpp.json": "f8be7b8be8ddbb10e9c8882a39aaba1502f6103458eea8e9662a930938c77adc",
+    "check.py": "2362c53c1813135c3dfc36511e6786de82008f0cb3695c088b5ede4578a873d1",
+    "control-sites.json": "43e3d62cdff66efc12487d5c6216b2add7864aa25fcf80c2212b723deeedb394",
+    "native-kernel.json": "1d93a9bc50af723dec7666fb696de0636a8fe9e2bf5897ed56c0528a123fe639",
+    "original-source.json": "9441c5102668d51dc73499797501ac3bc093783d0dfcf2df18091ce1b1bed0b9",
+    "projection.json": "30287896e872cfde60eb4fbbd39097b5ae87383363a3c7d68e0eec57d1429c9f",
+    "readme.en.md": "3bcef768951b25d3288f5354c0e77510e275f40ce80645bc9d2984c325add1cd",
+    "README.md": "006aca5ccc260d6cc374e9b9a1f0715eb3d11778b3a9caa34b8fd25122d719c1",
+    "readme.zh-TW.md": "006aca5ccc260d6cc374e9b9a1f0715eb3d11778b3a9caa34b8fd25122d719c1",
+    "reference-pins.json": "34df03d5dca4daa709fd0899f50e24864886d1418f2e89331bda34af09b7f811",
+    "review.py": "671922a8ea8c29f48e72bb7accfa1286c7270175af6b195e933499a21e39f1eb",
+    "selected.json": "2007ec77483679d318401107c5397e2e17d274b5e750a825fa37448dc077fa29",
+    "style-and-layout.json": "a253fea8d47ec99214dad8cf087bf42044abcb0b8ec68b1f870339c7eef9c4ad"
+  },
+  "excluded_generated_archives": "build/",
+  "full_original_callee_ABI_proved": false,
+  "physical_ABI_proved": false,
+  "target_execution": false,
+  "ISA_emulation": false,
+  "linked": false,
+  "BIN_exported": false
+}

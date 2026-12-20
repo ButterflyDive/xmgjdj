@@ -1,0 +1,181 @@
+{
+  "schema": "TSL9-direct-memory-native-implementation-seal-v1",
+  "members": [
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/check.py",
+      "bytes": 1613,
+      "sha256": "d341e95e7497d41e35e269577c65d3a86bd9947d78afa6ed668079054794d127"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/check.sh",
+      "bytes": 121,
+      "sha256": "dd2cd87aa3502bf45b373fb97db407b820bf705861d77ed6a802d05da350d281"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/probe.py",
+      "bytes": 10009,
+      "sha256": "6b8d1d4cd5caad138815fd7233748f43f2436a88a303d2327b787e6af8d14a17"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/probe.sh",
+      "bytes": 121,
+      "sha256": "e35316fb2378b0c1b8e06bef599cffa998e7a88790d21c7bc407686a4b925c58"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/readme.en.md",
+      "bytes": 3727,
+      "sha256": "9520495165c9bbdec258ca7eb6eb789879dacfab082fa6e9fb6439635a8bc78d"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/README.md",
+      "bytes": 3729,
+      "sha256": "a9a91fa74f110950fe0d49b3a4661931fff94bc35cbcbfced89e1db5e6ceac20"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/readme.zh-TW.md",
+      "bytes": 3729,
+      "sha256": "a9a91fa74f110950fe0d49b3a4661931fff94bc35cbcbfced89e1db5e6ceac20"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/receipts/historical-ordinary-c.json",
+      "bytes": 14535,
+      "sha256": "842970c15e36326a416314d1c914ea5dca25b61d13706bbf25882bf6de97221f"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/receipts/historical-ordinary-cpp.json",
+      "bytes": 14623,
+      "sha256": "4dde45b490b589c8cca0fd6bc924b7f8f979e100ffee506342ffabc0202278b7"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/receipts/native-c.json",
+      "bytes": 13646,
+      "sha256": "39f260fc43152794c423aa1091e0405fb8c55cf4db4f5ff5097183c906e3e670"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/receipts/native-cpp.json",
+      "bytes": 13734,
+      "sha256": "35d9ff8de09df67ef182c00646c7cd6d86b09c2e3258880905169c7b8346d84f"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/implementation/results.json",
+      "bytes": 2283,
+      "sha256": "4ad281420590bca5c3538b38cbdf8971ed69844c816185b417512eb6cbf84e0e"
+    }
+  ],
+  "model_members": [
+    {
+      "path": "experiments/tsl9-resident-memory-native/.gitignore",
+      "bytes": 21,
+      "sha256": "0cf256cc9234b415f912f5b0e9f8c9364688466041611047cd3f599c35f4efa6"
+    },
+    {
+      "path": "experiments/tsl9-resident-memory-native/readme.en.md",
+      "bytes": 3727,
+      "sha256": "9520495165c9bbdec258ca7eb6eb789879dacfab082fa6e9fb6439635a8bc78d"
+    },
+    {
+      "path": "experiments/tsl9-resident-memory-native/README.md",
+      "bytes": 3729,
+      "sha256": "a9a91fa74f110950fe0d49b3a4661931fff94bc35cbcbfced89e1db5e6ceac20"
+    },
+    {
+      "path": "experiments/tsl9-resident-memory-native/readme.zh-TW.md",
+      "bytes": 3729,
+      "sha256": "a9a91fa74f110950fe0d49b3a4661931fff94bc35cbcbfced89e1db5e6ceac20"
+    },
+    {
+      "path": "experiments/tsl9-resident-memory-native/source-map.json",
+      "bytes": 1273,
+      "sha256": "8df734942d9e178188fb73ebcf4a14aebd77f330a109362c405c8062a59bb78e"
+    },
+    {
+      "path": "experiments/tsl9-resident-memory-native/src/native.c",
+      "bytes": 2773,
+      "sha256": "b6cb7740f17d984a7d7a88d2090abfee5755dce97092b7fdd0b7c6284d964305"
+    },
+    {
+      "path": "experiments/tsl9-resident-memory-native/src/native.h",
+      "bytes": 513,
+      "sha256": "1468fb5384938bdee808dbeab4437aa4d63fe4ccccddcbc39f0279eb7b8871ac"
+    },
+    {
+      "path": "experiments/tsl9-resident-memory-native/verify.py",
+      "bytes": 491,
+      "sha256": "8c8377555175afa4fd1c452ba52b3416253b004110eda9ddd35d092fd24e7f80"
+    },
+    {
+      "path": "experiments/tsl9-resident-memory-native/verify.sh",
+      "bytes": 122,
+      "sha256": "92fa4223cbf8e982ae396ebad18cc58e140dd503a0a5171ec95717d0338dff00"
+    }
+  ],
+  "external_pins": [
+    {
+      "path": "experiments/tsl9-resident-memory-leaves/src/memory_leaves.c",
+      "bytes": 2191,
+      "sha256": "8ae6a79601257495da71dc4850b21021da8e1f983e5590f528da3f56f4780536"
+    },
+    {
+      "path": "experiments/tsl9-resident-memory-leaves/src/memory_leaves.h",
+      "bytes": 1596,
+      "sha256": "c2b1104675fa0980bbc3c1d8674d0dbfd7fd9fd8c11462427bb46401d3cd52c2"
+    },
+    {
+      "path": "experiments/tsl9-resident-memory-leaves/src/io.h",
+      "bytes": 617,
+      "sha256": "07ae472015938fd46557f83951dc377cb4f66ae462de3bcecef044bde09066f8"
+    },
+    {
+      "path": "experiments/tsl9-resident-memory-leaves/source-map.json",
+      "bytes": 1494,
+      "sha256": "5c9b074480a6b8ac3efa0ed294905c4ef4e5401b1111c2f5e8668419780f7ada"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-resident-memory-2026-10-22/implementation/seal.json",
+      "bytes": 7117,
+      "sha256": "73633f762a07d435e0c72cb176485bd68300ced2bd6bd28ca02f5ed06e228d5e"
+    },
+    {
+      "path": "apk-analysis/tsl9-v4160-irq-native-2026-10-21/compiler-review/elf32.py",
+      "bytes": 3960,
+      "sha256": "00a231e3bbd881a9961c12fefd15565364cd813250a46a7b20851a6b9f3a2141"
+    }
+  ],
+  "review_seals": {
+    "native_abi_review": {
+      "path": "apk-analysis/tsl9-v4160-resident-native-2026-10-22/abi-review/seal.json",
+      "bytes": 1076,
+      "sha256": "483125d826b798b81d01822c99f9d8d3b455a1b2c87c7c749ff0abdcfb4d557e"
+    },
+    "source_precopy_review": {
+      "path": "apk-analysis/tsl9-v4160-resident-memory-2026-10-22/precopy-review/seal.json",
+      "bytes": 923,
+      "sha256": "4f4e2f48659aa8fc4af0cf81defa803dccf91fb8a96f25ecd134a74e7ed0aeab"
+    },
+    "source_fill_review": {
+      "path": "apk-analysis/tsl9-v4160-config-lifetime-2026-10-22/memset-review/seal.json",
+      "bytes": 1508,
+      "sha256": "1205a20b4338922034bbb8727fb462491ba52da6499e81e359230dfa9364d975"
+    },
+    "source_copy_review": {
+      "path": "apk-analysis/tsl9-v4160-ota-handler-compact-2026-10-22/callee-review/seal.json",
+      "bytes": 1771,
+      "sha256": "5b915632290d82c30545fa9ec517fc96bb67d706abf71f592e53354c3a622a8c"
+    }
+  },
+  "profiles_measured": 2,
+  "selected_public_entries_bytes": 152,
+  "other_real_global_functions_bytes": 230,
+  "whole_object_allocated_bytes": 382,
+  "native_normal_projection": "memory/result and preserved A1/A2/SP/S/GP/RA; not scratch/full register prefix",
+  "HOST_adapter_execution": false,
+  "unchanged_HOST_rerun": false,
+  "original_full_register_ABI_proved": false,
+  "original_extent_ownership_proved": false,
+  "installed_provider_proved": false,
+  "target_execution": false,
+  "ISA_emulation": false,
+  "linked": false,
+  "BIN_exported": false,
+  "hardware_OTA_proved": false
+}

@@ -1,0 +1,111 @@
+{
+  "schema": "TSL9-IRQ-frozen-register-compiler-blocker-index-v1",
+  "results": [
+    {
+      "kind": "original",
+      "mode": "c",
+      "metadata": "receipts/original-c.json",
+      "artifact_dir": "build/blocked-ca0d54326f53496c858b4187a632a3a2-c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-placement-2026-10-21\\compiler-review\\build\\blocked-ca0d54326f53496c858b4187a632a3a2-c\\verification.json",
+      "sha256": "1d6896454ffab98f46ed63f565bf7c0f19afb4c2d6fe11f4dbe280182ccddaf4",
+      "native_compilation_succeeded": false,
+      "native_verification_passed": false,
+      "actual_native_function_sizes": null
+    },
+    {
+      "kind": "original",
+      "mode": "cpp",
+      "metadata": "receipts/original-cpp.json",
+      "artifact_dir": "build/blocked-9271b6d5152243dd9f0c2cfa5aa28f61-cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-placement-2026-10-21\\compiler-review\\build\\blocked-9271b6d5152243dd9f0c2cfa5aa28f61-cpp\\verification.json",
+      "sha256": "05bf18a01d3d343f67b2205cde8eb56a5f16e2dcdaf812c553819fd61e72921b",
+      "native_compilation_succeeded": false,
+      "native_verification_passed": false,
+      "actual_native_function_sizes": null
+    },
+    {
+      "kind": "return_commit_source",
+      "mode": "c",
+      "metadata": "receipts/return-source-c.json",
+      "artifact_dir": "build/return-commit-b1bc9c790e004e1b851a641436de6b1b/c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-placement-2026-10-21\\compiler-review\\build\\return-commit-b1bc9c790e004e1b851a641436de6b1b\\c\\verification.json",
+      "sha256": "b9c2f3942416176c3c8885e17f02d351d5d50a6ebe54e096365260ba75c05695",
+      "native_compilation_succeeded": false,
+      "native_verification_passed": false,
+      "actual_native_function_sizes": null
+    },
+    {
+      "kind": "return_commit_source",
+      "mode": "cpp",
+      "metadata": "receipts/return-source-cpp.json",
+      "artifact_dir": "build/return-commit-b1bc9c790e004e1b851a641436de6b1b/cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-placement-2026-10-21\\compiler-review\\build\\return-commit-b1bc9c790e004e1b851a641436de6b1b\\cpp\\verification.json",
+      "sha256": "b63daf685b140828b09b1feb8d77388792e8df6c8499bfd9f4ae855926bfb554",
+      "native_compilation_succeeded": false,
+      "native_verification_passed": false,
+      "actual_native_function_sizes": null
+    },
+    {
+      "kind": "A1_allocation",
+      "mode": "c",
+      "metadata": "receipts/allow-a1-c.json",
+      "artifact_dir": "build/allow-a1-e2d9e93c56b7410c894009cd285da4a5-c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-placement-2026-10-21\\compiler-review\\build\\allow-a1-e2d9e93c56b7410c894009cd285da4a5-c\\verification.json",
+      "sha256": "ecda483fc221dbaad443f8898f706724cee554e46d08a4085f7cf5b59c4343ca",
+      "native_compilation_succeeded": false,
+      "native_verification_passed": false,
+      "actual_native_function_sizes": null
+    },
+    {
+      "kind": "A1_allocation",
+      "mode": "cpp",
+      "metadata": "receipts/allow-a1-cpp.json",
+      "artifact_dir": "build/allow-a1-3873760c75294e1988d46009e4ce0b47-cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-placement-2026-10-21\\compiler-review\\build\\allow-a1-3873760c75294e1988d46009e4ce0b47-cpp\\verification.json",
+      "sha256": "79adeaef7b1d17465499438ed6e68975e5951e73253d17d502b8ce0570780127",
+      "native_compilation_succeeded": false,
+      "native_verification_passed": false,
+      "actual_native_function_sizes": null
+    },
+    {
+      "kind": "combined_return_A1",
+      "mode": "c",
+      "metadata": "receipts/combined-c.json",
+      "artifact_dir": "build/return-commit-2ddc2380f2c14b12b4c2d5e52998b58f/c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-placement-2026-10-21\\compiler-review\\build\\return-commit-2ddc2380f2c14b12b4c2d5e52998b58f\\c\\verification.json",
+      "sha256": "ed616d02df4a63f4e3898c0a4256ddc4bbb8f63de96129f42d6fc8c7f1b7d267",
+      "native_compilation_succeeded": false,
+      "native_verification_passed": false,
+      "actual_native_function_sizes": null
+    },
+    {
+      "kind": "combined_return_A1",
+      "mode": "cpp",
+      "metadata": "receipts/combined-cpp.json",
+      "artifact_dir": "build/return-commit-2ddc2380f2c14b12b4c2d5e52998b58f/cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-placement-2026-10-21\\compiler-review\\build\\return-commit-2ddc2380f2c14b12b4c2d5e52998b58f\\cpp\\verification.json",
+      "sha256": "8bc34371c0b868042d49cad33e14ff444a1b1fe4ccd08aa0e806caa22028ff9d",
+      "native_compilation_succeeded": false,
+      "native_verification_passed": false,
+      "actual_native_function_sizes": null
+    }
+  ],
+  "primary_formal_receipts": [
+    {
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-placement-2026-10-21\\compiler-review\\build\\blocked-ca0d54326f53496c858b4187a632a3a2-c\\verification.json",
+      "sha256": "1d6896454ffab98f46ed63f565bf7c0f19afb4c2d6fe11f4dbe280182ccddaf4",
+      "mode": "c"
+    },
+    {
+      "receipt": "${ANALYSIS_WORKSPACE}\\apk-analysis\\tsl9-v4160-placement-2026-10-21\\compiler-review\\build\\blocked-9271b6d5152243dd9f0c2cfa5aa28f61-cpp\\verification.json",
+      "sha256": "05bf18a01d3d343f67b2205cde8eb56a5f16e2dcdaf812c553819fd61e72921b",
+      "mode": "cpp"
+    }
+  ],
+  "bounded_profiles": 4,
+  "native_verification_passed": false,
+  "original_ABI_proved": false,
+  "original_fixed_placement_proved": false,
+  "firmware_BIN_produced": false,
+  "next_implementation_action": "Investigate readable branch-first calculation/store/commit lifetime formulation without weakening original register contracts; not yet tested."
+}

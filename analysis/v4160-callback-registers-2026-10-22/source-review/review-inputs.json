@@ -1,0 +1,22 @@
+{
+  "producer_runner_sha256": "62304e37df139cd08baea6c1442b658e742b5fa79b048124d5a5991cf91e9eb1",
+  "producer_dependencies": {
+    "probe_gp.py": "4b532c096eab5c3d939d8b0a7f20c67cd02ed4ceeca952d57d2242d7b88ee1fe",
+    "machine.py": "a828185e3703d3382424f43a14603d97463ff6febe27489e1c98c57dfc27f18f",
+    "source_gate.py": "1be92ffbd75e12e481b80ddce16fa3f492e59325cd397b5546f5f1c1e49c8268"
+  },
+  "selected_receipt_sha256": {
+    "c": "fe70fe087dd9c9517f89ffe8faed59cf6d7e2e9ea10c2313bb85c6a19ae85540",
+    "cpp": "2be08710de89f4fd450a22eb44fe1a3916bd8393ba5b7c46395eb5f7f26427ed"
+  },
+  "source_files": {
+    "experiments/tsl9-v4160-callback-registers/src/callback.c": "c3b59b7438991cd5c0d48a793b47cdde5e0ed6a3a8c311dd8e2e451cc0460739",
+    "experiments/tsl9-v4160-callback-registers/src/callback.h": "4c61e9746cb30b18c9ae5cabef1e5618bfd003379df47d34f17d668bf7fc9f0b",
+    "experiments/tsl9-v4160-callback-registers/src/io.h": "08838df777b5fc441637e02fe6539fb24e42b238c9d87ddf4bf03ab84df87e01"
+  },
+  "native_bytes": 624,
+  "native_instructions": 223,
+  "original_extent_bytes": 632,
+  "remaining_eight_bytes_owned_or_safe": false,
+  "whole_original_ABI_admitted": false
+}

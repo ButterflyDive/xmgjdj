@@ -1,0 +1,9 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+#include <stdint.h>
+#ifdef __cplusplus
+extern "C"
+#endif
+__attribute__((used)) uint32_t tsl9_feature_state_records_provider_105c4(const volatile uint8_t *p)
+{
+    return p[3] == 4;
+}

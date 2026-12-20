@@ -1,0 +1,27 @@
+{
+  "schema": "TSL9-resident-native-parent-seal-v1",
+  "members": {
+    "README.md": "23fb139727b0ac719cb57cf73825381ee033cb924c4271250d2d657bcf5a2df7",
+    "readme.zh-TW.md": "23fb139727b0ac719cb57cf73825381ee033cb924c4271250d2d657bcf5a2df7",
+    "readme.en.md": "22f4986e68427a48663a50d35fc93ef70333ed07dcbfb238059714066fc1526d",
+    "check-parents.py": "e5e9c7d0f22a24b09f6ef800b39dbbd44f550d53dbf68d851acc28945f653caf",
+    "implementation/seal.json": "ee796f84e71402ea3a4fa1d76eaaa1ce6463ded4ce0ecff57672617cf6627082",
+    "abi-review/seal.json": "483125d826b798b81d01822c99f9d8d3b455a1b2c87c7c749ff0abdcfb4d557e",
+    "callback-review/seal.json": "3c7e4614edeeb07d0a493767669ddf693298b38387658aa4dd8cc5371c9f84ab"
+  },
+  "external_inputs": {
+    "analysis/v4160-resident-memory-2026-10-22/parent-seal.json": "d849b8ff384c83eb4934009d8715fb407c247a0af2e137a4afa1e4178e55516f",
+    "analysis/v4160-resident-memory-2026-10-22/implementation/seal.json": "73633f762a07d435e0c72cb176485bd68300ced2bd6bd28ca02f5ed06e228d5e",
+    "analysis/v4160-config-lifetime-2026-10-22/implementation/seal.json": "9500911ca141554964490694cead0c4511998a6a75ad9181665696b89d6a8220",
+    "analysis/v4160-ota-source-wiring-2026-10-22/parent-seal.json": "97e8bef8c2ba3d64d6eda2520f8ae9f3f87068a32b46924baedfe936b97c2194"
+  },
+  "mutable_root_documents_not_dependency": true,
+  "public_entries": 3,
+  "public_normal_effect_return_projection_only": true,
+  "original_full_register_prefix_ABI_proved": false,
+  "original_extent_ownership_proved": false,
+  "callback_lifetime_proved": false,
+  "native_candidate_promoted": false,
+  "new_BIN": false,
+  "goal_status": "active"
+}

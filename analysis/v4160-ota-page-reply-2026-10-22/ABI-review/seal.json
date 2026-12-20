@@ -1,0 +1,110 @@
+{
+  "schema": "TSL9-reply-ABI-review-seal-v1",
+  "passed": true,
+  "files": [
+    {
+      "path": "closure.json",
+      "bytes": 2960,
+      "sha256": "3a7f2a64fd9bae22f8c28d09f3cfe0477864ec6e71902223a6c87f17ccfcce33"
+    },
+    {
+      "path": "contract.py",
+      "bytes": 4607,
+      "sha256": "b340b480813ee11af9147a4bb986d217084b1f185a4639b49c62b947dc0693b3"
+    },
+    {
+      "path": "finalize.py",
+      "bytes": 4985,
+      "sha256": "f64f8a2f012bd8eb493b97854091636d90c09d008aeff673bb1c22c240cbac34"
+    },
+    {
+      "path": "frontiers.json",
+      "bytes": 2642,
+      "sha256": "44db077f0b4791d952036c492ff217b9b0c7366fc1efabd030ec8cffc43a4ba6"
+    },
+    {
+      "path": "metadata/final-c.json",
+      "bytes": 33454,
+      "sha256": "f09e009615da973623d6643233a106e8af5fb26a873823101d2446b0443878b2"
+    },
+    {
+      "path": "metadata/final-cpp.json",
+      "bytes": 33458,
+      "sha256": "8b152888d02ce25abdc76b0a5557174dab80ef5982d9bd0a2eb034f88748bb3e"
+    },
+    {
+      "path": "metadata/order-audit-c.json",
+      "bytes": 36968,
+      "sha256": "fad2dd3fabf1b0140539504d84e82f38c094cb501f2bc236cb08a886ab7b5834"
+    },
+    {
+      "path": "metadata/order-audit-cpp.json",
+      "bytes": 36968,
+      "sha256": "a6a657ffac1118af1b7508fb7c8186536d8649302bacef2471b6d78017ca6507"
+    },
+    {
+      "path": "native.py",
+      "bytes": 10589,
+      "sha256": "a6f64ae51a1aeaad78a678b9db71d3af9439710e4a39ccb1c696d92b42883907"
+    },
+    {
+      "path": "native.sh",
+      "bytes": 282,
+      "sha256": "89e775dd40a00b6d667c556cc785a43066e1f1236c9910e5a2e08f01ae776370"
+    },
+    {
+      "path": "order_audit.py",
+      "bytes": 6860,
+      "sha256": "27b30ed67af0419df38f85255dea4fe78f8aef04553ae4723365cef6f3c06c75"
+    },
+    {
+      "path": "original-abi.json",
+      "bytes": 4043,
+      "sha256": "89069a6bc7b9ee948b69a97a295f5e09b77202d0f0156705da06db1a641bee07"
+    },
+    {
+      "path": "readme.en.md",
+      "bytes": 3521,
+      "sha256": "559467b85d6bc2bed6b3ac141907a028ff10be9b0a782ae9e574001099f6f0ed"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3464,
+      "sha256": "3eefd7d09df08c15238533bde8c67375eaaa64e6540875bf4e3628b3cfd017cf"
+    },
+    {
+      "path": "readme.zh-CN.md",
+      "bytes": 2307,
+      "sha256": "22aca320102d934a2fa6e69a1ba94d5d38f29083ca407df31cca30431762dc8e"
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "bytes": 3464,
+      "sha256": "3eefd7d09df08c15238533bde8c67375eaaa64e6540875bf4e3628b3cfd017cf"
+    },
+    {
+      "path": "review.py",
+      "bytes": 7698,
+      "sha256": "76b2df6a939fcb140793a17135384b4e37467411da93fe574b23e19fcf504a5e"
+    },
+    {
+      "path": "review.sh",
+      "bytes": 282,
+      "sha256": "0ff44578aaf1920a004593a5d8ff37fa7c10ff82504cec889f238b1efe26ef2f"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 1057,
+      "sha256": "5834bc830543c1060afc34eced5e2dbce7f99ee3bdebae917a9a04f0b7600b23"
+    },
+    {
+      "path": "verify.sh",
+      "bytes": 282,
+      "sha256": "3c510db1098c17f0666ff191b39f0ff323fcd0d4b1d412ba1a8e7abd3d904c61"
+    }
+  ],
+  "default_mode": "metadata-only",
+  "actual_build_artifacts_included": false,
+  "target_execution": false,
+  "hardware_OTA_admitted": false
+}

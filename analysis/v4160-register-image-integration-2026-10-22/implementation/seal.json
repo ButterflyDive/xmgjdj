@@ -1,0 +1,146 @@
+{
+  "schema": "TSL9-register-scheduled-source-image-seal-v1",
+  "passed": true,
+  "members": [
+    {
+      "path": "check_image.py",
+      "bytes": 3803,
+      "sha256": "76b22877efa631b92718e33ca5bd22b0bced71ccdfe7000401fef651d66b02c2"
+    },
+    {
+      "path": "check_image.sh",
+      "bytes": 137,
+      "sha256": "60f03f68bcf140a17991d5cf9d26ac4159c1d78f077d564489a7a4b1ec4a5863"
+    },
+    {
+      "path": "readme.en.md",
+      "bytes": 5982,
+      "sha256": "4187ce9a9700a5ccc6a9ff46c046b1a80fc8587fa2f59e6fa5cce423aa63e101"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6246,
+      "sha256": "44553d31f20bd8ad5132cb898a8365b807eee97d5c6c9019c13ad06e338a6ae5"
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "bytes": 6246,
+      "sha256": "44553d31f20bd8ad5132cb898a8365b807eee97d5c6c9019c13ad06e338a6ae5"
+    },
+    {
+      "path": "receipts/c.json",
+      "bytes": 1375513,
+      "sha256": "a3c4adfdec77c0400d85c5735ef40672cece29f2d1138c9f7828d63b77532c75"
+    },
+    {
+      "path": "receipts/cli-options.json",
+      "bytes": 5054,
+      "sha256": "8106c4edb5cdf093c994f51348c15f472c61ffdcc9f532b8e6468f07eb63af7c"
+    },
+    {
+      "path": "receipts/cpp.json",
+      "bytes": 1376511,
+      "sha256": "81bb34a75d4847c844bd8b32a1fe7d0b8ead50d877e9e92170d11fd38e4f1b61"
+    },
+    {
+      "path": "results.json",
+      "bytes": 3469,
+      "sha256": "080e83abc8a44377959037a19a8527e3b6f6a47f52433f86372e7b1ec43d3386"
+    },
+    {
+      "path": "seal.py",
+      "bytes": 4783,
+      "sha256": "d3787f140599d26bdf2d9828916d77e7f6a6ff70440ac3f9237612ea82e0f235"
+    },
+    {
+      "path": "test_cli.py",
+      "bytes": 2386,
+      "sha256": "ad94f6d218751198ce4d0608acd8ff1b59aaba0e8a649ac6ce25fc9bbd7bf2fa"
+    },
+    {
+      "path": "verify_image.py",
+      "bytes": 41985,
+      "sha256": "93100f6512b513a8e2757476a5d7b9c02aeb8ae97736cdeec83f3da259142e33"
+    },
+    {
+      "path": "verify_image.sh",
+      "bytes": 138,
+      "sha256": "71596dad961f5da3de59870bf1c72d0a1c26f7f48fe0eb43f9ac77cb1a5c678a"
+    }
+  ],
+  "model_members": [
+    {
+      "path": "experiments/tsl9-v4160-register-image-integration/.gitignore",
+      "bytes": 7,
+      "sha256": "181314065df2f2fdaf920b1a8b5311daa216a2d6489a06ada5b49cc514d89417"
+    },
+    {
+      "path": "experiments/tsl9-v4160-register-image-integration/original-image-layout.ld",
+      "bytes": 126450,
+      "sha256": "651a8f14d09e373cb5523ec12f97d1fcce3ff26a51b3d835ae55d0239945507b"
+    },
+    {
+      "path": "experiments/tsl9-v4160-register-image-integration/prepare_manifest.py",
+      "bytes": 6829,
+      "sha256": "91501fdb0a1a456bc1241f83d44cf950379f9138584df05a8305ae76f48715fd"
+    },
+    {
+      "path": "experiments/tsl9-v4160-register-image-integration/readme.en.md",
+      "bytes": 5982,
+      "sha256": "4187ce9a9700a5ccc6a9ff46c046b1a80fc8587fa2f59e6fa5cce423aa63e101"
+    },
+    {
+      "path": "experiments/tsl9-v4160-register-image-integration/README.md",
+      "bytes": 6246,
+      "sha256": "44553d31f20bd8ad5132cb898a8365b807eee97d5c6c9019c13ad06e338a6ae5"
+    },
+    {
+      "path": "experiments/tsl9-v4160-register-image-integration/readme.zh-TW.md",
+      "bytes": 6246,
+      "sha256": "44553d31f20bd8ad5132cb898a8365b807eee97d5c6c9019c13ad06e338a6ae5"
+    },
+    {
+      "path": "experiments/tsl9-v4160-register-image-integration/source-manifest.json",
+      "bytes": 1634571,
+      "sha256": "2ac3a0e317f7e67d30306be8e50e4ed53e9f794596a12ae5a29ab3ced14047d0"
+    },
+    {
+      "path": "experiments/tsl9-v4160-register-image-integration/verify.py",
+      "bytes": 406,
+      "sha256": "a07c704cfd7cc6b9b6a15e45acd3320201877075a3149a9ae9dde383dbf9473e"
+    },
+    {
+      "path": "experiments/tsl9-v4160-register-image-integration/verify.sh",
+      "bytes": 132,
+      "sha256": "c7500d9a450c3567c2a29e102473c7ee5126825cce5207f8253b51359096be91"
+    }
+  ],
+  "independent_review_seals": [
+    {
+      "path": "../ABI-review/seal.json",
+      "bytes": 1632,
+      "sha256": "78ca189dde159d1c266f7cf7fd6c8c6fd24548aef04c3338e336ff3e4dd37668"
+    },
+    {
+      "path": "../source-review/seal.json",
+      "bytes": 2764,
+      "sha256": "1255bd2f5f2d343f7b8186d73040801c618425c991c7446a6d85b92fdda87327"
+    }
+  ],
+  "selected_receipts": 2,
+  "image_sha256": "0ee64183daaa140acac7dbb6c0f7c26d1fe625344ed158151731a9b2632fb667",
+  "storage_image_identical_to_original": true,
+  "readable_functions": 11,
+  "partial_readable_reconstruction": true,
+  "compiler_plus_explicit_ABI_scheduling": true,
+  "compiler_alone_emitted_final_order": false,
+  "strict_ROM_provider": false,
+  "full_GPR_prefix_equivalence": false,
+  "pointwise_equivalence": false,
+  "asynchronous_equivalence": false,
+  "physical_compatibility": false,
+  "hardware": false,
+  "target_execution": false,
+  "flashable": false,
+  "OTA_ready": false
+}

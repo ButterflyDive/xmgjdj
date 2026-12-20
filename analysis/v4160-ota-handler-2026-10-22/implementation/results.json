@@ -1,0 +1,37 @@
+{
+  "schema": "TSL9-readable-OTA-handler-selected-v1",
+  "results": [
+    {
+      "kind": "host",
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-handler\\build\\formal-host\\c\\verification.json",
+      "sha256": "9a2133f1c322cec351e040147932dc72ee126ccea3948dade0f4d5b14dfbc1fe",
+      "metadata": "receipts/host-c.json"
+    },
+    {
+      "kind": "host",
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-handler\\build\\formal-host\\cpp\\verification.json",
+      "sha256": "f656cae545cd10b48cc7ef49dcece4c793b4c61bc2c48a0719c54cf1e96c27f8",
+      "metadata": "receipts/host-cpp.json"
+    },
+    {
+      "kind": "native",
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-handler\\build\\formal-native\\c\\verification.json",
+      "sha256": "083c0761c60b504a6774c9ff6ffa9a54c9de75752667ac86239346a2cf4230eb",
+      "metadata": "receipts/native-c.json"
+    },
+    {
+      "kind": "native",
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-handler\\build\\formal-native\\cpp\\verification.json",
+      "sha256": "335237d1b53f89d5889d6c408ae1143123f50cdc9122ad11db5653c32491a45a",
+      "metadata": "receipts/native-cpp.json"
+    }
+  ],
+  "build_archives_published": false,
+  "native_ABI_proved": false,
+  "original_placement_admitted": false,
+  "BIN_exported": false
+}

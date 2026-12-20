@@ -1,0 +1,55 @@
+{
+  "IRQ_save_difference_bytes": 8,
+  "ISA_emulation": false,
+  "actual_ELF_byte_controls_per_language": 18,
+  "all_program_original_boundaries": true,
+  "exact_leaf_bytes": 198,
+  "excluded": [
+    "preliminary-c.json",
+    "preliminary-cpp.json",
+    "frame-pass-review/"
+  ],
+  "five_leaf_original_byte_identity": true,
+  "fixed_profile_MIR_diagnostics": 8,
+  "frame_scheduling_audit_separate": true,
+  "full_async_or_hardware_or_OTA_proof": false,
+  "known_program_interiors": 5,
+  "native_bytes": 262,
+  "native_component_ELF_sha256": "575b2e1009437c77d71081fffeaa32988ff10b23c78decb01e9ad976c5e6c9c7",
+  "native_instructions": 99,
+  "network": false,
+  "new_whole_image_incoming_reverified": false,
+  "ordinary_C_universal_impossibility_proved": false,
+  "passed": true,
+  "program_bytes": 100,
+  "program_instructions": 38,
+  "quarter_save_difference_bytes": 6,
+  "receipts": {
+    "c": {
+      "path": "receipts/c.json",
+      "producer": {
+        "mode": "c",
+        "path": "experiments/tsl9-v4160-flash-register-prefix/build/native-final/c/verification.json",
+        "runner_sha256": "617757c0bfe4612ca87337c7a84c98d68551876a2f5208bbb00df85bb61db09a",
+        "schema": "ID2966-flash-register-prefix-native-v1",
+        "sha256": "afa1b8d805bc81bc505f9a36f19992dad732107149016e3982b0516ee63d0b1a"
+      },
+      "sha256": "ab4e456e4f1d456a6b653d3b1c59d0d0e2e95168541aa5e07cee0b1a6dde8c40"
+    },
+    "cpp": {
+      "path": "receipts/cpp.json",
+      "producer": {
+        "mode": "cpp",
+        "path": "experiments/tsl9-v4160-flash-register-prefix/build/native-final/cpp/verification.json",
+        "runner_sha256": "617757c0bfe4612ca87337c7a84c98d68551876a2f5208bbb00df85bb61db09a",
+        "schema": "ID2966-flash-register-prefix-native-v1",
+        "sha256": "0f938950368a2a7821275abbbaf14e95ad0460f1a943fa901df71f8893296a3a"
+      },
+      "sha256": "ec19893e0886878247fea0f044abeb9a6aea57e05dbb5d29fc13145ec48a6fe1"
+    }
+  },
+  "schema": "TSL9-native-register-prefix-independent-review-summary-v1",
+  "source_frame_save_order_restored": false,
+  "target_execution": false,
+  "uncompiled_MIR_transcript_controls": 4
+}

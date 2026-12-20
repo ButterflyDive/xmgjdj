@@ -1,0 +1,61 @@
+{
+  "schema": "ID2966-independent-host-guard-review-seal-v2",
+  "members": [
+    {
+      "path": "audit-guard.py",
+      "bytes": 6882,
+      "sha256": "a986b53cf1d87949116b729f28742d0941edb2cfb5863aa33f23a5363bd21cdb"
+    },
+    {
+      "path": "check-review.py",
+      "bytes": 7335,
+      "sha256": "1ce8826ef1fb8ce393e367fa0f9b971868e19f9363aa27ba2087a6da29bdcac6"
+    },
+    {
+      "path": "check-review.sh",
+      "bytes": 315,
+      "sha256": "b7ba76f7138b15a7f9966485bfa19de0a33c082efd717bf6ba0edb89adf2042f"
+    },
+    {
+      "path": "readme.en.md",
+      "bytes": 4075,
+      "sha256": "e1b6c8486f145bbd3fd260f1dd458394a844797c398c35feb91f8ec73cd11553"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3431,
+      "sha256": "e24da5bbb4f38224016707f80064d827f70c414f1f2037bf44a75ae719b535e5"
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "bytes": 3431,
+      "sha256": "e24da5bbb4f38224016707f80064d827f70c414f1f2037bf44a75ae719b535e5"
+    },
+    {
+      "path": "receipts/host-c.json",
+      "bytes": 35849,
+      "sha256": "df1c008b98a8d426c7ce3fda79b2e4bd96227f8b0af285dfa9478ea62b52081a"
+    },
+    {
+      "path": "receipts/host-cpp.json",
+      "bytes": 35962,
+      "sha256": "fd19e915b8f544ae95a70c66349fd804c23a6f93cc13cf19efbe7caa1f1d7846"
+    },
+    {
+      "path": "receipts/independent-guard.json",
+      "bytes": 2526,
+      "sha256": "000d9783bec5ed375bb0e4f26232386c403a37b4de03de47496235dc284a5396"
+    },
+    {
+      "path": "review.json",
+      "bytes": 3047,
+      "sha256": "4796271d0d474f72d7d8bcb22eb94da1ddcd43cbcea5f62770f09f62138b4ac8"
+    }
+  ],
+  "old_review_seal_sha256": "f5cec050e258486cb7205c2354742e197ed7632fa5f943cc3a0a2bf9760c92f6",
+  "target_execution": false,
+  "hardware": false,
+  "network": false,
+  "new_firmware_BIN": false,
+  "OTA_ready": false
+}

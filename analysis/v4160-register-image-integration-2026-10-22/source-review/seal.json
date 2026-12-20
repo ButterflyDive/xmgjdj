@@ -1,0 +1,85 @@
+{
+  "schema": "ID2966-independent-register-scheduled-image-seal-v1",
+  "members": {
+    "README.md": {
+      "bytes": 6607,
+      "sha256": "07e15f3cb5df9387c381d85e132be8b8e8318569d8bf3b81d286e9a463297849"
+    },
+    "check-review.py": {
+      "bytes": 4229,
+      "sha256": "e73a97c4fb057c1b0aa79b396255d6569ea1c11216d8e79a8c0c64659eeb19bd"
+    },
+    "check-review.sh": {
+      "bytes": 126,
+      "sha256": "09ab424c1c2c03dcfe495518b1f11148302df91ff63b89f73d20572f422bc0a6"
+    },
+    "control-language.py": {
+      "bytes": 2713,
+      "sha256": "92e94284d78da6f97c75fa121422a2355cfeeb4e0b6ff07c84f4d868aecf37b3"
+    },
+    "final-C-review.json": {
+      "bytes": 7415,
+      "sha256": "6f3ea464e652bb63e4a0a1380e0c1a926536c64d9ade835e11f5918146658ca8"
+    },
+    "final-CPP-review.json": {
+      "bytes": 7419,
+      "sha256": "a9f76eb9c97cec0ec5aa0359424828f6662d5ee0a0bc9c7fc0840261c0944e70"
+    },
+    "frame-chain.py": {
+      "bytes": 3942,
+      "sha256": "aa81791f9a0890b08f5928c82e5ad687dec758dbce8c12a167ca08ce446dbb48"
+    },
+    "image-gate.py": {
+      "bytes": 6081,
+      "sha256": "6a52927aad086c2f383f5a26f274e592e3849744baa0a990f2ab121521fc31bf"
+    },
+    "language-controls.json": {
+      "bytes": 1027,
+      "sha256": "3473824e0722d596ef359c575f599372b04641815decd2ea2eee0b4ca3f9ee3f"
+    },
+    "producer-c.json": {
+      "bytes": 1375513,
+      "sha256": "a3c4adfdec77c0400d85c5735ef40672cece29f2d1138c9f7828d63b77532c75"
+    },
+    "producer-cpp.json": {
+      "bytes": 1376511,
+      "sha256": "81bb34a75d4847c844bd8b32a1fe7d0b8ead50d877e9e92170d11fd38e4f1b61"
+    },
+    "provenance.py": {
+      "bytes": 9626,
+      "sha256": "aa0841baaeeaee9bde5cdae67d8a81ef6409e930222bb47446113fb692669e82"
+    },
+    "readme.en.md": {
+      "bytes": 6605,
+      "sha256": "4d468c3e7389ed4feab53f7ad7e2ac1d6f1352e9bc352f791b5527c6696568fd"
+    },
+    "readme.zh-TW.md": {
+      "bytes": 6607,
+      "sha256": "07e15f3cb5df9387c381d85e132be8b8e8318569d8bf3b81d286e9a463297849"
+    },
+    "review-inputs.json": {
+      "bytes": 365,
+      "sha256": "073f17ac65d9b0ea6edada363aa4361c159272b845ece49a562b61665a8631a1"
+    },
+    "review.json": {
+      "bytes": 4197,
+      "sha256": "d3094480d43879bb8ec2bcfa7814de50bb04f81cedd250839e8dd8674160a83b"
+    },
+    "scheduling-c.json": {
+      "bytes": 3210,
+      "sha256": "d8dd993f24a80081aa3791bbe141b422e6c9e30eff8ef679bfb770daac354536"
+    },
+    "scheduling-cpp.json": {
+      "bytes": 3214,
+      "sha256": "eb524175e0cf5cff189a8cfc9faa8d622762d59004632db093ae7028424317f1"
+    }
+  },
+  "sealed_members": 18,
+  "published_full_build_archives": false,
+  "target_execution": false,
+  "ISA_emulation": false,
+  "network": false,
+  "hardware": false,
+  "ROM_provider": false,
+  "OTA_ready": false
+}

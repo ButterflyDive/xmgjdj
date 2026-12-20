@@ -1,0 +1,60 @@
+{
+  "schema": "TSL9-reply-entry-call-correction-seal-v1",
+  "files": [
+    {
+      "path": "check.py",
+      "bytes": 8092,
+      "sha256": "6022fc94dd5a06811724b316a82166e3a834d55a56f091f1f692e60a92b16a33"
+    },
+    {
+      "path": "check.sh",
+      "bytes": 279,
+      "sha256": "e19d0d4d0fa3cf6d60ecbf7830f163bc861b2af8858ccb26c2138bc2e61cac14"
+    },
+    {
+      "path": "correction.json",
+      "bytes": 2415,
+      "sha256": "9831fdc30e5ebafd93fbe737ae5007752f59c7e648d81e77b0fbfe087751d8b9"
+    },
+    {
+      "path": "metadata/boundary-c.json",
+      "bytes": 3557,
+      "sha256": "106d4cfe86caf50777814a040080d61aa1e27151a488ff20417df765502fba8e"
+    },
+    {
+      "path": "metadata/boundary-cpp.json",
+      "bytes": 3559,
+      "sha256": "506506ec605fe59b65e67206c8f866ed08b2f8bce00858b081c31f73601b54e4"
+    },
+    {
+      "path": "metadata/original.json",
+      "bytes": 1243,
+      "sha256": "586d42920c2979b97b32dbd8d6025c5c192bc5075a060f70ac9931b80719a070"
+    },
+    {
+      "path": "readme.en.md",
+      "bytes": 2263,
+      "sha256": "4946820338ac1ea59d293719d732147c8cdfff2f1085ac5e40bc872280a8fa98"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2274,
+      "sha256": "9726870f3222540cd021a266d0b8db79fdb35bf961490b228e6c3b0cc5c374cc"
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "bytes": 2274,
+      "sha256": "9726870f3222540cd021a266d0b8db79fdb35bf961490b228e6c3b0cc5c374cc"
+    },
+    {
+      "path": "seal.py",
+      "bytes": 2527,
+      "sha256": "bfa7f84b7dc53f8d39262896662bdd2f59d1031d32386858128c1458316e8854"
+    }
+  ],
+  "default_mode": "metadata-only",
+  "actual_build_artifacts_included": false,
+  "old_seals_modified": false,
+  "target_execution": false,
+  "hardware_OTA_validated": false
+}

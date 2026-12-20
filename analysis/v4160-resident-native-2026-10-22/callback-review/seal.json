@@ -1,0 +1,27 @@
+{
+  "schema": "TSL9-original-App-field44-callback-source-seal-v1",
+  "members": {
+    "check.py": "939e9ee6cb0dd28923052c41e358287119771e3234f606b41de3e04551ede210",
+    "check.sh": "5aa81c917d5175416ceeef4c88354e6a2039c5c7539c1937a63dfe8a7a45fe71",
+    "capture.py": "f6e2942907fa65ae2544c78bc04f9d6c479cc69af37a8e70fd743a08f880411a",
+    "ledger.json": "d608b245926353b97b413359f35efbbf2038a26747f143e31159124be5feade3",
+    "README.md": "01835eee7655967eb758615fcc1af93837123ce6523bc0b5fd3d289051ba654a",
+    "readme.zh-TW.md": "01835eee7655967eb758615fcc1af93837123ce6523bc0b5fd3d289051ba654a",
+    "readme.en.md": "fa8f095be3e0082a16707291893101bc7c3caabf590c9ab2bedf5d2b664a43ab",
+    "selected.json": "f56f3ac06d0004456e15f292556943bdfe93e0461c441dae21eba9c1d0736f33"
+  },
+  "external_inputs": {
+    "analysis/v4160-allocator-callback-2026-10-22/callback-review/seal.json": "82ccc4a6dbd43fd467993291629fa62c6de3e8662b844f8fa43a90d821d47a0d",
+    "analysis/v4160-resident-memory-2026-10-22/continuation-review/seal.json": "b453913bfa81f02d097527cba2ee826b253dd43c7873be17d7881bb7b7b49ecc",
+    "analysis/v4160-interrupt-init-2026-10-21/source/final-audit.json": "4d6745033aae496576b9db2fb7467396fbfda5067713cf1451a34b949b414283"
+  },
+  "actual_source_bytes": 454,
+  "actual_source_rows": 167,
+  "callback_entry_source_CFG_bytes": 364,
+  "metadata_original_FUNC364_proved": false,
+  "ELF_subset_only": true,
+  "whole_callback_or_config52_lifetime_proved": false,
+  "temperature_label_inferred": true,
+  "HOST_or_RV32_execution": false,
+  "new_BIN": false
+}

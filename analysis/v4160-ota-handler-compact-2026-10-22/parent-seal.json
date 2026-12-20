@@ -1,0 +1,26 @@
+{
+  "schema": "TSL9-compact-OTA-handler-parent-seal-v1",
+  "members": {
+    "README.md": "0408af8ee2fac53d68965055a6075de3f873900f90071b796a167ed3058d8f6b",
+    "readme.zh-TW.md": "0408af8ee2fac53d68965055a6075de3f873900f90071b796a167ed3058d8f6b",
+    "readme.en.md": "aa997f60ff68cbc5507c028f5252f773acce56dc48fdd5945075d42a3c069d17",
+    "plan.zh-TW.md": "f40cd5e44a4384b27fcbdf303ac902a1adc6d8174aeddb04e0b944dfa76e57cf",
+    "plan.en.md": "89eca79657257d6a8cdd63661b798f101864b280fe6a64c6669011769b138d12",
+    "check-parents.py": "c2251ebe77aec3639d6fbbe5aa88eca7c925943429d42dc0ea9bd3f78fd91da9",
+    "baseline-context.json": "38deaba1f5c53e5a31d922db858dfa4943c43a60057cf9eee77ce76e81c617a2",
+    "allocation-observations.json": "7744a9b08aa83c08512953c89678b934bacc2da9d6cf9c95cf0036d3cc222166",
+    "implementation/seal.json": "d8fbefe2907c8271a42f135246ecaa5df37a087081a48b161162750d00fcc692",
+    "ABI-review/seal.json": "a84b537a764c149a0fd625b87614f9e1e1d26ae8f3b132ca6892a4204ec8a853",
+    "callee-review/seal.json": "5b915632290d82c30545fa9ec517fc96bb67d706abf71f592e53354c3a622a8c"
+  },
+  "external_inputs": {
+    "analysis/v4160-ota-handler-2026-10-22/source-review/seal.json": "7e32146e97e26f74eefa36fa8d8eab4d558dd1deae37e88bef8ccc4d8b059615",
+    "analysis/v4160-ota-handler-2026-10-22/parent-seal.json": "33440fb6938658e700e23e161b1539275eff169fd8df798c0d2197c45d56616b",
+    "analysis/v4160-ota-handler-2026-10-22/ERRATA.md": "7ca834a92eb04949b7df305bf5de617573e99319a875988946cc13c63185448a"
+  },
+  "mutable_root_documents_not_dependency": true,
+  "metadata_only": true,
+  "original_ABI_admitted": false,
+  "placement_admitted": false,
+  "new_BIN": false
+}

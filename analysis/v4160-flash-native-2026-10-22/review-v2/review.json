@@ -1,0 +1,74 @@
+{
+  "schema": "ID2966-independent-flash-host-guard-review-v2",
+  "passed": true,
+  "old_review_seal_sha256": "f5cec050e258486cb7205c2354742e197ed7632fa5f943cc3a0a2bf9760c92f6",
+  "old_host_runner_sha256": "d1f470a8539eb9815eaa65230a6da974f7dd21b2c009950516e0e3d250cc377e",
+  "runner_sha256": "9c58f4ec67704d64ae8c72eb46c0cb05286e1e3558c21677594683b07f5977b9",
+  "current_inputs": [
+    {
+      "path": "experiments/tsl9-v4160-flash-native/verify_host.py",
+      "sha256": "9c58f4ec67704d64ae8c72eb46c0cb05286e1e3558c21677594683b07f5977b9"
+    }
+  ],
+  "host_receipts": [
+    {
+      "mode": "c",
+      "path": "receipts/host-c.json",
+      "sha256": "df1c008b98a8d426c7ce3fda79b2e4bd96227f8b0af285dfa9478ea62b52081a",
+      "archive_path": "c/verification.json"
+    },
+    {
+      "mode": "cpp",
+      "path": "receipts/host-cpp.json",
+      "sha256": "fd19e915b8f544ae95a70c66349fd804c23a6f93cc13cf19efbe7caa1f1d7846",
+      "archive_path": "cpp/verification.json"
+    }
+  ],
+  "audit_receipts": [
+    {
+      "path": "receipts/independent-guard.json",
+      "sha256": "000d9783bec5ed375bb0e4f26232386c403a37b4de03de47496235dc284a5396"
+    }
+  ],
+  "guard_scope": "Every positive and six behavior-negative executable launch; before subprocess, unchanged after; replay reparses all seven executables",
+  "host_architecture": "Derived only from current sys.executable format/OS/encoding/machine plus struct pointer width; never inferred from candidate test artifact",
+  "actual_host_format": "PE AMD64 0x8664 /64bits",
+  "actual_RV32_guard_rejection_before_subprocess": true,
+  "old_17_members_preserved": true,
+  "old_checker_expected_to_reject_current_runner": true,
+  "fresh_host_per_language": {
+    "groups": 5,
+    "cases": 481,
+    "checks": 247191,
+    "compiled_behavior_controls": 6,
+    "guarded_test_executables": 7
+  },
+  "reused_historical_independent_effects_per_language": {
+    "groups": 1,
+    "cases": 12,
+    "checks": 8964,
+    "compiled_controls": 12,
+    "rerun": false
+  },
+  "reused_native_component": {
+    "bytes": 256,
+    "instructions": 98,
+    "functions": 6,
+    "ELF_sha256": "1097156d90ee982a6c03c903785b563acae0357d1bbc7b7c2e29315adbf5d613",
+    "recompiled": false
+  },
+  "resolved_guard_draft_error": "platform.machine() was empty; final guard derives architecture directly from current Python executable, not a guessed or candidate-selected machine",
+  "boundaries": [
+    "Format gate is not an untrusted-code sandbox or proof of code semantics",
+    "Only actual Windows PE runs were performed by this review; non-Windows format support is source-reviewed",
+    "Existing physical nonreturn GPR/pointwise-asynchronous/save-order limits remain",
+    "Six original program tail bytes remain unowned; no whole image or OTA acceptance claim",
+    "Historical independent run-effects.py is archival and must not be rerun through an unverified compiler output"
+  ],
+  "target_execution": false,
+  "ISA_emulation": false,
+  "hardware": false,
+  "network": false,
+  "new_firmware_BIN": false,
+  "OTA_ready": false
+}

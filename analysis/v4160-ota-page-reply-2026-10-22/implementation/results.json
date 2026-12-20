@@ -1,0 +1,70 @@
+{
+  "schema": "TSL9-page-reply-selected-implementation-results-v1",
+  "passed": true,
+  "results": [
+    {
+      "kind": "host",
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-page-reply\\build\\formal-host-v1\\c\\verification.json",
+      "archive_relative": "experiments/tsl9-v4160-ota-page-reply/build/formal-host-v1/c/verification.json",
+      "metadata": "receipts/host-c.json",
+      "sha256": "5a5ea35e71a89ac77de7399b555769250c631220a9ebea481f43a08d6d50628e"
+    },
+    {
+      "kind": "host",
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-page-reply\\build\\formal-host-v1\\cpp\\verification.json",
+      "archive_relative": "experiments/tsl9-v4160-ota-page-reply/build/formal-host-v1/cpp/verification.json",
+      "metadata": "receipts/host-cpp.json",
+      "sha256": "48ab8678895096ab263294897f9ad7bb8a8678f0e981522dc07e81cae0787281"
+    },
+    {
+      "kind": "native",
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-page-reply\\build\\formal-native-final\\c\\verification.json",
+      "archive_relative": "experiments/tsl9-v4160-ota-page-reply/build/formal-native-final/c/verification.json",
+      "metadata": "receipts/native-c.json",
+      "sha256": "97b50c6d1de459468a0b175c3a0240412a2203b6c5ef98fcbb152e76a0212392"
+    },
+    {
+      "kind": "native",
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-page-reply\\build\\formal-native-final\\cpp\\verification.json",
+      "archive_relative": "experiments/tsl9-v4160-ota-page-reply/build/formal-native-final/cpp/verification.json",
+      "metadata": "receipts/native-cpp.json",
+      "sha256": "3d5a7e8ed9e72dbf84d9d5d38f1f6b37f216346392f4a391400ff55489f57e22"
+    }
+  ],
+  "native": {
+    "bytes": 124,
+    "instructions": 50,
+    "compiler_only_identity": false,
+    "explicit_ABI_order_changed_bytes": 28,
+    "ordered_linked_original_identity": true,
+    "provider_witness_only": true,
+    "TX_provider_bytes": 0,
+    "raw_IR_controls": 11,
+    "actual_compiled_controls": 3
+  },
+  "host": {
+    "groups": 3,
+    "cases": 87,
+    "checks": 3634,
+    "actual_compiled_controls": 6,
+    "guard_every_launch": true
+  },
+  "independent_review_seals": {
+    "source-review": "2fe1ed8e78cbb6e054a0368c330b5d1d15f9c75bc0510769340371464b3d32f3",
+    "code-review": "846060d277aa5d42265982877508836e7188eef88139c5974185308c775c98c4",
+    "ABI-review": "aa6fd6963c3e7e4c4ead08f33941090ffdf3af0a3a55142beaf298f7a7d78623",
+    "scheduling-review": "eaaa06854f003879d3630608aabab01fcaafaa38f7e073f2185c64f3a938ab54"
+  },
+  "metadata_published_only": true,
+  "original_BIN_codegen_input": false,
+  "full_image": false,
+  "universal_opaque_native_SP_S_ABI": false,
+  "RV32_execution": false,
+  "hardware": false,
+  "network": false,
+  "OTA_ready": false
+}

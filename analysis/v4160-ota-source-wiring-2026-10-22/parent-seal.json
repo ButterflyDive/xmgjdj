@@ -1,0 +1,29 @@
+{
+  "schema": "TSL9-OTA-source-wiring-parent-seal-v1",
+  "members": {
+    "README.md": "f2bf323e49e3172732a231f57074375707f2e04f1e02f381d573ca64efb11c91",
+    "readme.zh-TW.md": "f2bf323e49e3172732a231f57074375707f2e04f1e02f381d573ca64efb11c91",
+    "readme.en.md": "9efc40bac892293c3ebf2154e476134dd9bd38195e6637bbd045ad49393a2f6c",
+    "plan.zh-TW.md": "0556cec5a837c7f3eaa0213786f1a354451f09160cbe7deb676744ad735b15c5",
+    "plan.en.md": "8fc6f9de3fa324dd7aaac2c6d6592977b2f8cfa8439f0e43d1c99c48abe6f31f",
+    "original-ROM-boundary.json": "7d8724b55546e43417f3993c90125c66262c01267e8f6ce9969a37a69d98d351",
+    "check-parents.py": "8e8f4953c417493347680e5eb9115a4416ae94fb6a10fa3915cc3a94d6e0965e",
+    "implementation/seal.json": "991123fb03f16907413f45adcde96252127db7edf8c84911cd094bc96b2c20da",
+    "ABI-review/seal.json": "b853981f3b6452851040dce0ead4b9ae180b3492d6039ed239af4301b2d69391",
+    "allocator-review/seal.json": "e039ece24d70ee9c3b78a64d6d3b58b052ed3e08161a70aa89bd20ef9089999e"
+  },
+  "external_inputs": {
+    "analysis/v4160-ota-handler-compact-2026-10-22/implementation/seal.json": "d8fbefe2907c8271a42f135246ecaa5df37a087081a48b161162750d00fcc692",
+    "analysis/v4160-ota-handler-layout-2026-10-22/parent-seal.json": "5944a92d871afdaf33009d382f17edcac505754ffec41418592c50e8bf590ada",
+    "experiments/tsl9-v4160-tx-image-integration/original-image-layout.ld": "651a8f14d09e373cb5523ec12f97d1fcce3ff26a51b3d835ae55d0239945507b",
+    "experiments/tsl9-v4160-ota-handler-compact/src/ota_handler.c": "3c3df0dcbdc91ab798a67857e789b090342b6727651d095fd300f32ff04c423b",
+    "experiments/tsl9-v4160-ota-handler-compact/src/io.h": "0d54c0e7900b24b4a2d4e5e6153f30b2ffbcffdfbd5b195ca837d16eb319d5c1",
+    "experiments/tsl9-v4160-ota-handler-compact/src/ota_handler.h": "fa6165d20e935b5c69dbab733c2340de13093a8827840bbffbce491bf9dd61de"
+  },
+  "mutable_root_documents_not_dependency": true,
+  "actual_checks_separate_from_metadata": true,
+  "numerical_address_witness_only": true,
+  "ROM_provider": false,
+  "physical_ABI_or_OTA_admitted": false,
+  "goal_status": "active"
+}

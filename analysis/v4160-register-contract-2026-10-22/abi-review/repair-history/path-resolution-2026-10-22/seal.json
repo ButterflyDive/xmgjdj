@@ -1,0 +1,24 @@
+{
+  "schema": "TSL9-register-independent-ABI-review-seal-v1",
+  "members": {
+    "check.py": "206bf6189f2edeb090382c7fa7118de1dbf31ad56023fe72e2bcd1efe54dafb0",
+    "readme.en.md": "cb6b0945c6cf8afbccb38b8e9017deaba6d92bc0d72398c5cf6bea768e685f13",
+    "README.md": "fb1d78be4d2ff7ae5fd8854bb2c062fc3081d5a12cf13148f76e01d6dbcff30f",
+    "readme.zh-TW.md": "fb1d78be4d2ff7ae5fd8854bb2c062fc3081d5a12cf13148f76e01d6dbcff30f",
+    "reference-pins.json": "8a9c967864456876a70e179fabb90dba19dc4172574b35631713fef1cdbeffbc",
+    "review-compare-c.json": "87d011c3ad4381ae011f777bd1c2eefa2888d8443572a1caec418ca324a82d05",
+    "review-compare-cpp.json": "c89d0ae90545f8cf5849a38ffb0d74869ecc352c949780447c70976987d789f4",
+    "review-copy-c.json": "c3cb66e81b88c3b976e99e230f5490610f834da61631e17244a72b2035872268",
+    "review-copy-cpp.json": "eabe22845c48ad234f39ce984007d45d21aa302897c5fbd5baa19600220d5d65",
+    "review-fill-c.json": "0c45cf3c7308844c526eb0c9851f7d84e3ef7427fc882ad38cb478f83b35ec7d",
+    "review-fill-cpp.json": "9c67462525a4ff61ae280892601a6ad3c70ed6ef866100a677f6c801129a8461",
+    "review.py": "4b18eab6be9f425815bb7a6946826443c74b6008937160fbd18eebae5d7216dc",
+    "selected-kernels.json": "32e65ede14fe78a96d474b707d57ace97a14159a168f9824cc2e550d20343b0d",
+    "selected.json": "6713df2baff001157e04f866b4c07595ca564f708816ee46aa81302b1479fc55",
+    "semantic-deltas.json": "e203e8d3ab55022ba1012eca85ef479c1f7c27c6fb30f82ab55935a827d9da1c"
+  },
+  "physical_ABI_proved": false,
+  "target_execution": false,
+  "linked": false,
+  "BIN_exported": false
+}

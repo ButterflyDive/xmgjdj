@@ -1,0 +1,42 @@
+{
+  "schema": "final-native-independent-ABI-binding-seal-v1",
+  "passed": true,
+  "members": [
+    {
+      "path": "replay.py",
+      "bytes": 5045,
+      "sha256": "379fa31f9c19e6559564d47903a04e8b484eef1ec112f0631eba8de0021502a9"
+    },
+    {
+      "path": "report.json",
+      "bytes": 6665,
+      "sha256": "a063c59afe648508ec74f0ef64cfb6478a09a224f2aaa9f1d3b00cc1d1585aeb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1389,
+      "sha256": "e42886bc0a35bfb2bd9120fb708777c20bfb6d32cd69c43b66f5a7bb9fb62c4d"
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "bytes": 1389,
+      "sha256": "e42886bc0a35bfb2bd9120fb708777c20bfb6d32cd69c43b66f5a7bb9fb62c4d"
+    },
+    {
+      "path": "readme.en.md",
+      "bytes": 1486,
+      "sha256": "1fb7de14cefe707e27a4bded1fb8af665b9c5fc5d5f2f2d4647b045e6ee24ed6"
+    }
+  ],
+  "base_ABI_seal_sha256": "8ebc042584c195424f0ec1b137fa2666bc34017a91baa198e7aab18723606b12",
+  "writers_stopped": true,
+  "normal_contracts": true,
+  "full_role_identity": false,
+  "pointwise_async_equivalence": false,
+  "full_image_integration": false,
+  "target_execution": false,
+  "emulation": false,
+  "network": false,
+  "hardware": false,
+  "new_BIN": false
+}

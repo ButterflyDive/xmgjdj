@@ -1,0 +1,56 @@
+{
+  "schema": "TSL9-candidate-memory-selected-v1",
+  "results": [
+    {
+      "kind": "host",
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-resident-memory-leaves\\build\\formal-host\\c\\verification.json",
+      "sha256": "e62b3ee3efe87e4559293de2ff00fa0bfc7ccf3b8c3481473166b2df002813b4",
+      "metadata": "receipts/host-c.json"
+    },
+    {
+      "kind": "host",
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-resident-memory-leaves\\build\\formal-host\\cpp\\verification.json",
+      "sha256": "8c6babca1f5244957978f7dd2bdd5b6dda61b49923d1776a0ccc2cd6ec3c27d3",
+      "metadata": "receipts/host-cpp.json"
+    },
+    {
+      "kind": "native",
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-resident-memory-leaves\\build\\first-native\\c\\verification.json",
+      "sha256": "c6edf94394b35b82897b62dce33bdad57cbdacf3795653580908ae7e971adad8",
+      "metadata": "receipts/native-c.json"
+    },
+    {
+      "kind": "native",
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-resident-memory-leaves\\build\\first-native\\cpp\\verification.json",
+      "sha256": "bbc1978dfbec990148293b82196ff26b4da67730a1323e795253a33ddd57701f",
+      "metadata": "receipts/native-cpp.json"
+    }
+  ],
+  "HOST_per_language": {
+    "groups": 4,
+    "cases": 27,
+    "checks": 219,
+    "compiled_mutations": 3
+  },
+  "native": {
+    "public_function_bytes": {
+      "compare": 146,
+      "fill": 138,
+      "copy": 160
+    },
+    "real_local_begin_bytes": 86,
+    "total_allocated_bytes": 530,
+    "instructions": 218,
+    "true_IO_UND": 5,
+    "RELA": 13
+  },
+  "installed_identity_proved": false,
+  "native_candidate_ABI_proved": false,
+  "linked": false,
+  "BIN_exported": false,
+  "target_execution": false
+}

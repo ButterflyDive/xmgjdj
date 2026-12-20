@@ -1,0 +1,57 @@
+{
+  "schema": "TSL9-IRQ-image-independent-source-review-seal-v1",
+  "members": [
+    {
+      "path": "README.md",
+      "bytes": 6090,
+      "sha256": "17fd91f1ddbdbf008bdcb045c34d0d7672e64cd2c22124d3ea24adae740a36a1"
+    },
+    {
+      "path": "readme.en.md",
+      "bytes": 6819,
+      "sha256": "c3e2fb45b9351b8131447e3db2945eeb3cb60d63fb18585c3ccfb877d7b6fc7d"
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "bytes": 6090,
+      "sha256": "17fd91f1ddbdbf008bdcb045c34d0d7672e64cd2c22124d3ea24adae740a36a1"
+    },
+    {
+      "path": "check-review.py",
+      "bytes": 6410,
+      "sha256": "f3d1d019010faf97310570eb9adb98f76b767d9570f88f0a1cc45106bd6ab6a9"
+    },
+    {
+      "path": "check-review.sh",
+      "bytes": 316,
+      "sha256": "df225984d4ce1119a096d7e951418be91903e4920efd082e7d023d12a703c69d"
+    },
+    {
+      "path": "review.json",
+      "bytes": 3763,
+      "sha256": "5a258e7fc7afc9a474979814b958d84a213684d76ff6d277dceb34597f16f773"
+    },
+    {
+      "path": "checksum-note.json",
+      "bytes": 2119,
+      "sha256": "8d6eaa7351655f088d6237d557e1433a4ef5cad579b84510951fe7fc70219182"
+    },
+    {
+      "path": "receipts/c.json",
+      "bytes": 739511,
+      "sha256": "2cfa25c465da1f6c49b5ffa41f259a8a6cd1ff47618a86ac9a6eeb223d2fe51d"
+    },
+    {
+      "path": "receipts/cpp.json",
+      "bytes": 740035,
+      "sha256": "b4c0400b3497adc2bb285b3a1ab35dc73fb692d431a1b484409234b539fffdd3"
+    }
+  ],
+  "reviewed_runner_sha256": "b26410ae9a0d9dece3e5404fb311407dd7c3022a08a7d2fb8c8df7834496c854",
+  "partial_readable_C_only": true,
+  "flashable": false,
+  "OTA_ready": false,
+  "target_execution": false,
+  "ISA_emulation": false,
+  "hardware": false
+}

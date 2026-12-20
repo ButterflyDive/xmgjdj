@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "current_source_files_checked": 16,
+  "source_report": [
+    {
+      "path": "check.py",
+      "sha256": "28034fc487be21030ff83f4abba37c5235ab8b22fc1e7e1afd6ef0c80a82cb13",
+      "Git_exit": 1
+    },
+    {
+      "path": "host.py",
+      "sha256": "2c33ed09a13945b74722897acd03735cef0b056e976c7ec6bd473bff4e623752",
+      "Git_exit": 1
+    },
+    {
+      "path": "host_harness.c",
+      "sha256": "addc4bad46d968d1e12504120a17de8f45eb011ac8c632dcd32a0fb73f9ff007",
+      "Git_exit": 1
+    },
+    {
+      "path": "native-kernel.json",
+      "sha256": "bffe4c2f53058715a4b9807cdcff30ebe44a0001a3323640e365bf9072768ab8",
+      "Git_exit": 1
+    },
+    {
+      "path": "native-verified-c.json",
+      "sha256": "fd9221634b54efa9cbf3fa6a19939a3734255936d7907031583df377e2ff55eb",
+      "Git_exit": 1
+    },
+    {
+      "path": "native-verified-cpp.json",
+      "sha256": "f215708d173e9ff73412ce62db920bee1954a085d05c42e86bf67845c212d0c3",
+      "Git_exit": 1
+    },
+    {
+      "path": "native.py",
+      "sha256": "7b9a65bcbc4eb3a8a633d863c3a22a9afbe96292f06fa3bdd06a999a9cfca852",
+      "Git_exit": 1
+    },
+    {
+      "path": "original-source-readback.json",
+      "sha256": "4854b21a79f513eaaac7f1c175f1dd5cb69c0cf5c268d73820dca30c2be43aff",
+      "Git_exit": 1
+    },
+    {
+      "path": "readme.en.md",
+      "sha256": "37d90b1efd3d8a345e0ea9d5f1e2a3b08bb2a6686d4d0ca5da5e419a91afce98",
+      "Git_exit": 1
+    },
+    {
+      "path": "README.md",
+      "sha256": "fa23901a6a592d3aed1985c936db4a7fb3297dc437c2b3bafc4b3cad57cafce1",
+      "Git_exit": 1
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "sha256": "fa23901a6a592d3aed1985c936db4a7fb3297dc437c2b3bafc4b3cad57cafce1",
+      "Git_exit": 1
+    },
+    {
+      "path": "reference-pins.json",
+      "sha256": "fea81ea11dd3e79f91366c2b11e416704a2511e7aaaf920409a3a726c0a67241",
+      "Git_exit": 1
+    },
+    {
+      "path": "selected.json",
+      "sha256": "91559c86f6802319baa8fedacfada54326828d58d8a3502531ac49ca2ce4d0a3",
+      "Git_exit": 1
+    },
+    {
+      "path": "source-ledger.json",
+      "sha256": "eae6760d351f51f32d38aaedc9341cf93abfb3da1c39b23fd3df4476b0899721",
+      "Git_exit": 1
+    },
+    {
+      "path": "source.py",
+      "sha256": "f80bd68d47f2320b27a7a04e524e6f804e81d5f5121484f3ac481efab28d7986",
+      "Git_exit": 1
+    },
+    {
+      "path": "style-and-layout.json",
+      "sha256": "998d728fcbd4b0a6a18d5aeec3339ba3a1ebb5dcad003048ed20983dba249682",
+      "Git_exit": 1
+    }
+  ],
+  "Git_binary_sha256": "c53279919fdea03474bb23b465b3a82287157491f1bd69a5eb82dd9831582333",
+  "Git_whitespace": "blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol",
+  "read_only_autocrlf_false_checks_literal_LF": true,
+  "intentional_trailing_space_control_rejected": true,
+  "portable_lookup_evidence": "style-and-layout.json: three synthetic W/D/P layouts and actual D previous source reader passed",
+  "final_HOST_allowed_create_only_owners": [
+    "model-review/build",
+    "case/build",
+    "experiments/tsl9-adc-config/build"
+  ],
+  "new_D_delivery_claimed": false,
+  "sh_runtime_verified": false
+}

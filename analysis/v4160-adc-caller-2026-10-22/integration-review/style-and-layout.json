@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "authored_LF_single_EOF_no_trailing_whitespace": [
+    {
+      "path": "actual-c.json",
+      "sha256": "5e71e9a6cc6a7b60b53ff58a2e2a6473ccb0ee9cdaaf97899dc72b94808217d7",
+      "Git_exit": 1
+    },
+    {
+      "path": "actual-cpp.json",
+      "sha256": "65802686e56656bcc1048bc254aea384bec0292c368d2525de9ae464bc163f89",
+      "Git_exit": 1
+    },
+    {
+      "path": "check.py",
+      "sha256": "368e0fa5ac561765623067ce533b8dd841f31167b96dd5d87836554309105e1a",
+      "Git_exit": 1
+    },
+    {
+      "path": "readme.en.md",
+      "sha256": "f223cf3100fa0a7ea06fd9f35858fecdaf8bbe67c4b0715afe9b6f48ebd4249f",
+      "Git_exit": 1
+    },
+    {
+      "path": "README.md",
+      "sha256": "62f2399b753ae657c489691f434299a6598f8947249e603e657f0ffef85fb19f",
+      "Git_exit": 1
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "sha256": "62f2399b753ae657c489691f434299a6598f8947249e603e657f0ffef85fb19f",
+      "Git_exit": 1
+    },
+    {
+      "path": "reference-pins.json",
+      "sha256": "b6dddbb6206592d0ecf8ce1f41b31a07b12fd4a161805ad4957b0df591350225",
+      "Git_exit": 1
+    },
+    {
+      "path": "selected.json",
+      "sha256": "bb1d38ee55841b1b37dc994b15bc02a07f754c016152eb8bf364e601d5356cd7",
+      "Git_exit": 1
+    }
+  ],
+  "Git_whitespace": "blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol",
+  "Git_binary_sha256": "c53279919fdea03474bb23b465b3a82287157491f1bd69a5eb82dd9831582333",
+  "read_only_core_autocrlf_false": true,
+  "actual_trailing_space_control_rejected": true,
+  "synthetic_W_D_P_lookup": [
+    "W",
+    "D",
+    "P"
+  ],
+  "sh_runtime_verified": false,
+  "new_D_P_delivery_claimed": false
+}

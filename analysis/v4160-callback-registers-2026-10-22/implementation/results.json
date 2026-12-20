@@ -1,0 +1,31 @@
+{
+  "schema": "TSL9-callback-registers-selected-formal-receipts-v1",
+  "results": [
+    {
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-callback-registers\\build\\formal-v1\\ordered\\c\\verification.json",
+      "metadata": "receipts/c.json",
+      "sha256": "fe70fe087dd9c9517f89ffe8faed59cf6d7e2e9ea10c2313bb85c6a19ae85540",
+      "native_bytes": 624,
+      "instructions": 223,
+      "uncovered_original_bytes": 8,
+      "original_ABI_admitted": false,
+      "original_placement_admitted": false
+    },
+    {
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-callback-registers\\build\\formal-v1\\ordered\\cpp\\verification.json",
+      "metadata": "receipts/cpp.json",
+      "sha256": "2be08710de89f4fd450a22eb44fe1a3916bd8393ba5b7c46395eb5f7f26427ed",
+      "native_bytes": 624,
+      "instructions": 223,
+      "uncovered_original_bytes": 8,
+      "original_ABI_admitted": false,
+      "original_placement_admitted": false
+    }
+  ],
+  "metadata_copy_only": true,
+  "build_archives_published": false,
+  "HOST_tests_rerun": false,
+  "BIN_exported": false
+}

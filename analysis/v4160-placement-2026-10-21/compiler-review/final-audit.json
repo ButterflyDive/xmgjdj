@@ -1,0 +1,32 @@
+{
+  "schema": "TSL9-IRQ-frozen-register-compiler-blocker-seal-v1",
+  "members": {
+    "elf32.py": "00a231e3bbd881a9961c12fefd15565364cd813250a46a7b20851a6b9f3a2141",
+    "ir_checks.py": "b9432308dbe4bb37e1a9c213b36302f782782213ac059c8f596bb68670edf3ba",
+    "verify_native.py": "420378340d5c1c1f53b2098310610b1f926be8e33358974c6a9c11b3d9d07f8b",
+    "probe_commit_return.py": "096a62c1b17e7446ee6daa99d1ba561632cadb6614b203212f1457ea60ed24b5",
+    "probe_allocator_a1.py": "8c111252588fca2eb0a770fb5652a1b090a1146da31a548d64d29a63789414cd",
+    "check_review.py": "858702c1632d9fb4e1f735cc05285061c84a3b6402c005feae985866ca94d58f",
+    "README.md": "5846b56ff8205ed1741506e89053dac946a00b586030462fb79336c0992d2538",
+    "readme.en.md": "c970fe84a7cff9a193d92235c443c0dc497062fc79878348c0b45885d95059d6",
+    "readme.zh-TW.md": "023422811eceabcc674c6c7c1b70e589ff816cc9fd51fe46a795635d4c51d06c",
+    "results.json": "b03fc09b932f804f4f5db0817ab00757c2e0022fc507acc8465d4587dfb25416",
+    "receipts/original-c.json": "1d6896454ffab98f46ed63f565bf7c0f19afb4c2d6fe11f4dbe280182ccddaf4",
+    "receipts/original-cpp.json": "05bf18a01d3d343f67b2205cde8eb56a5f16e2dcdaf812c553819fd61e72921b",
+    "receipts/return-source-c.json": "b9c2f3942416176c3c8885e17f02d351d5d50a6ebe54e096365260ba75c05695",
+    "receipts/return-source-cpp.json": "b63daf685b140828b09b1feb8d77388792e8df6c8499bfd9f4ae855926bfb554",
+    "receipts/allow-a1-c.json": "ecda483fc221dbaad443f8898f706724cee554e46d08a4085f7cf5b59c4343ca",
+    "receipts/allow-a1-cpp.json": "79adeaef7b1d17465499438ed6e68975e5951e73253d17d502b8ce0570780127",
+    "receipts/combined-c.json": "ed616d02df4a63f4e3898c0a4256ddc4bbb8f63de96129f42d6fc8c7f1b7d267",
+    "receipts/combined-cpp.json": "8bc34371c0b868042d49cad33e14ff444a1b1fe4ccd08aa0e806caa22028ff9d"
+  },
+  "selected_receipts": 8,
+  "bounded_profiles": 4,
+  "native_verification_passed": false,
+  "native_A2_A3_preservation_proved": false,
+  "actual_native_function_sizes": null,
+  "target_execution": false,
+  "ISA_emulation": false,
+  "network": false,
+  "hardware": false
+}

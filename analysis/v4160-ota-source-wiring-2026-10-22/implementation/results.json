@@ -1,0 +1,36 @@
+{
+  "schema": "TSL9-source-wiring-selected-v1",
+  "results": [
+    {
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-source-wiring\\build\\formal-v1\\c\\verification.json",
+      "sha256": "b141c6bec04d84dece53f60ffafb5fbab9aef2c5d6ef7ad5194ff5927cbce236",
+      "metadata": "receipts/c.json"
+    },
+    {
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-source-wiring\\build\\formal-v1\\cpp\\verification.json",
+      "sha256": "f129aa9210dbd84f6bf7efaa28d5ade6d285ed5fb5af5d0179ca664d9d24e9a7",
+      "metadata": "receipts/cpp.json"
+    }
+  ],
+  "historical_prototypes": [
+    {
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-source-wiring\\build\\first-c\\prototype.json",
+      "sha256": "49057732dbb7f26d17fc49e778938df09c16dcfe3d3642c63e6fe8b14a4546bd",
+      "metadata": "receipts/prototype-c.json"
+    },
+    {
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-source-wiring\\build\\first-cpp\\prototype.json",
+      "sha256": "1423f0c3eee66f72c30a24ed38e5dd3fca023691cc64fad14420e217d0c2520e",
+      "metadata": "receipts/prototype-cpp.json"
+    }
+  ],
+  "build_archives_published": false,
+  "source_entry_wired": true,
+  "ROM_provider": false,
+  "original_ABI_admitted": false,
+  "hardware_OTA_proved": false
+}

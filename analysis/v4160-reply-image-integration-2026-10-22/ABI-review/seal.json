@@ -1,0 +1,81 @@
+{
+  "schema": "TSL9-twelve-image-independent-ABI-seal-v1",
+  "passed": true,
+  "files": [
+    {
+      "path": "snapshot.py",
+      "bytes": 6235,
+      "sha256": "2d4f063dccf024d8398b7b8f05f97f99c70c5c94d0b5d1e69c9101bb26e3cb65"
+    },
+    {
+      "path": "baseline.json",
+      "bytes": 385795,
+      "sha256": "479a9a1c46ed03d531ce5b28af640698a2e9e920b6301c6b2ed2d4f5884c63e4"
+    },
+    {
+      "path": "review.py",
+      "bytes": 20154,
+      "sha256": "bbd6a2ed530e299e53aae8980dc02c39ef5640f6df70b1452515846b6f9319cc"
+    },
+    {
+      "path": "review.sh",
+      "bytes": 282,
+      "sha256": "0ff44578aaf1920a004593a5d8ff37fa7c10ff82504cec889f238b1efe26ef2f"
+    },
+    {
+      "path": "check.py",
+      "bytes": 385,
+      "sha256": "5935d85bf9a8981ddfee518dac615e67cc16266217dc7c9c68a312d7d1545e5a"
+    },
+    {
+      "path": "check.sh",
+      "bytes": 279,
+      "sha256": "e19d0d4d0fa3cf6d60ecbf7830f163bc861b2af8858ccb26c2138bc2e61cac14"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3202,
+      "sha256": "0243f5b732d547389a930911fc302dcb2a288e1e36fdeca46855c1eddf699d04"
+    },
+    {
+      "path": "readme.zh-TW.md",
+      "bytes": 3202,
+      "sha256": "0243f5b732d547389a930911fc302dcb2a288e1e36fdeca46855c1eddf699d04"
+    },
+    {
+      "path": "readme.en.md",
+      "bytes": 3257,
+      "sha256": "5e48819a048fdb171cdf837af54361900c1048275c16f8af6b2e2067e7683b41"
+    },
+    {
+      "path": "readme.zh-CN.md",
+      "bytes": 1529,
+      "sha256": "dbba7dabe63f324acb6c3f0219bed78279d32b2bee95e817dc409156f67fe7b8"
+    },
+    {
+      "path": "finalize.py",
+      "bytes": 5342,
+      "sha256": "02887587f197dbbfd8c4e23bfa080083e296f3c9b593c50e4da3737379f2e49c"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 2785,
+      "sha256": "4884939e89c099dd13ff9f5fdbe4f7397389c5875f93814981b1f6c9d4ee3322"
+    },
+    {
+      "path": "receipts/c.json",
+      "bytes": 19757,
+      "sha256": "1a050d3ad73f7ef4706512b3f3b27ddaa5db22650c81b48c6390197ea8136bc7"
+    },
+    {
+      "path": "receipts/cpp.json",
+      "bytes": 19761,
+      "sha256": "2bfe38f5c149af944fef5d19aeb7ab9672a904aabd8be25e46ed0c387459d811"
+    }
+  ],
+  "default_mode": "metadata-only",
+  "generated_build_artifacts_included": false,
+  "preliminary_build_reports_included": false,
+  "target_execution": false,
+  "hardware_OTA_admitted": false
+}

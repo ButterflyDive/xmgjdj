@@ -1,0 +1,50 @@
+{
+  "schema": "TSL9-OTA-TX-selected-metadata-v1",
+  "results": [
+    {
+      "kind": "host",
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-tx\\build\\formal-host-final\\c\\verification.json",
+      "sha256": "81642e98099b5e7f9224c2797d6be4f07d4ca3a6293fbdfb2fdb33ee77f4fabf",
+      "metadata": "receipts/host-c.json"
+    },
+    {
+      "kind": "host",
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-tx\\build\\formal-host-final\\cpp\\verification.json",
+      "sha256": "dd32f9933cc071e126c85944d0d4eb135f4f403358895ff454821e5cd8989c97",
+      "metadata": "receipts/host-cpp.json"
+    },
+    {
+      "kind": "native",
+      "mode": "c",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-tx\\build\\formal-native-sealed-inputs\\c\\verification.json",
+      "sha256": "5de8887850f45ae431d8c6beb31928ef82fb2a0c3c65920e3120489e965efc28",
+      "metadata": "receipts/native-c.json"
+    },
+    {
+      "kind": "native",
+      "mode": "cpp",
+      "receipt": "${ANALYSIS_WORKSPACE}\\experiments\\tsl9-v4160-ota-tx\\build\\formal-native-sealed-inputs\\cpp\\verification.json",
+      "sha256": "846bc9d97a8bd090a3c67f52678e3fbe1daf5c9551f7300b193dd71238f14c81",
+      "metadata": "receipts/native-cpp.json"
+    }
+  ],
+  "host_tests": {
+    "groups": 4,
+    "cases": 107,
+    "checks": 15605,
+    "compiled_controls_per_language": 8
+  },
+  "native": {
+    "bytes": 280,
+    "instructions": 96,
+    "size_fit_only": true,
+    "original_ABI_admitted": false,
+    "full_image_integration": false
+  },
+  "RV32_execution": false,
+  "ISA_emulation": false,
+  "network": false,
+  "hardware": false
+}

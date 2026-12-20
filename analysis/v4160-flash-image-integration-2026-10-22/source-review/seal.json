@@ -1,0 +1,74 @@
+{
+  "schema": "ID2966-independent-image-source-review-seal-v1",
+  "members": {
+    "README.md": {
+      "bytes": 6101,
+      "sha256": "531410561bfac072282e3b18019de40a8b5077ba60e70af66f2d49f318d1c83d"
+    },
+    "check-review.py": {
+      "bytes": 5030,
+      "sha256": "78f5196d268fee1c79e60d7a2b232d1a2738f06c9a7e7625a1fce0b87507c936"
+    },
+    "check-review.sh": {
+      "bytes": 126,
+      "sha256": "09ab424c1c2c03dcfe495518b1f11148302df91ff63b89f73d20572f422bc0a6"
+    },
+    "control-artifacts.py": {
+      "bytes": 7206,
+      "sha256": "9ab6cced9fab1c050647f30b94dc216d315b25dfc546498117277639e45e1d6f"
+    },
+    "final-C-review.json": {
+      "bytes": 5029,
+      "sha256": "238344930cba8ffde582986bb55d90f1e753da7d9aa76b6e2b6fe20708165b06"
+    },
+    "final-CPP-review.json": {
+      "bytes": 5033,
+      "sha256": "308884a8745e9b6a5e1ee8307df626cd6596163363de57a0a980617f9fe5a318"
+    },
+    "independent-controls.json": {
+      "bytes": 5142,
+      "sha256": "ff132b73d409b99d69a144829a4eca3e6d04afd1726fc5fb43fc40a375d77059"
+    },
+    "inspect-image.py": {
+      "bytes": 22543,
+      "sha256": "343ad0d403eec0eced15332b85ca009d3705155bd6fe3a97b6b9f0ba98bd6fc2"
+    },
+    "plan-review.json": {
+      "bytes": 1930,
+      "sha256": "71be89688c83e3549282cf5350d5fc24f8bab59427e0b57c61c8e9fa54644811"
+    },
+    "provenance.py": {
+      "bytes": 8518,
+      "sha256": "40ebce9d5dad2b49d1af8c6bafb60a501fc92ee7e153a5cea92242a0a87495be"
+    },
+    "readme.en.md": {
+      "bytes": 6229,
+      "sha256": "034e3b74e78fd9b97f661be9e365d8c8cb1303213779f913982db231df300a50"
+    },
+    "readme.zh-TW.md": {
+      "bytes": 6101,
+      "sha256": "531410561bfac072282e3b18019de40a8b5077ba60e70af66f2d49f318d1c83d"
+    },
+    "review.json": {
+      "bytes": 3308,
+      "sha256": "7d88fed3004413844c111a56badd57f89685abdf589efa1ab380d5658b540441"
+    },
+    "selected-c-verification.json": {
+      "bytes": 803111,
+      "sha256": "c92decef824aa6ec561ce17205ecd722c37a70b710c8289b0e436eca7185e59b"
+    },
+    "selected-cpp-verification.json": {
+      "bytes": 804103,
+      "sha256": "afc2097b10855038e6fb861b9fbcbaf79dbd804924b784cf96f9afd8a5ba5ebb"
+    },
+    "source-constraints.json": {
+      "bytes": 17685,
+      "sha256": "d29445adccff76de983d85bf0384c3fd5d9f5af5805387bebaf200dc495cd180"
+    }
+  },
+  "sealed_members": 16,
+  "historical_actual_build_archives_published": false,
+  "target_execution": false,
+  "hardware": false,
+  "OTA_ready": false
+}
